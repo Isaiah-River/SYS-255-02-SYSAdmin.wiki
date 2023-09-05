@@ -11,3 +11,4 @@ I then created a new local administrator account using a similar process as Lab 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c77172a0-5744-40f5-bf56-c87aa6b6e611)
 
+After this I configured my IPV4 for my ethernet connection. Initially I ran into an issue where I had two ethernets showing up. The reason for this is I had added the ethernet adapter to AD01 without removing the WAN connection. 
