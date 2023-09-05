@@ -5,5 +5,6 @@ After this I renamed the computer to the naming convention used, in this case ad
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/cfa57764-0daa-48d8-af95-ffd890a0a7a8)
 
 I then created a new local administrator account using a similar process as Lab 01, and then added it to the ad01-isaiah\Administrators group
+
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c77172a0-5744-40f5-bf56-c87aa6b6e611)
 
