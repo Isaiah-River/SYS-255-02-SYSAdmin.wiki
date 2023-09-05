@@ -1,4 +1,7 @@
-To start this lab we began by configuring our AD01 computer to have an ethernet cable.
+To start this lab we began by confirming our ping to champlain.edu still works on our workstation VM.
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3fbd722f-ca8d-4b15-825b-58dd603746a2)
+
+I then configured the AD01 computer to have an ethernet cable.
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8431e442-3dd5-4548-b807-4d9e2d4ebade)
 
 After this I renamed the computer to the naming convention used, in this case ad01-isaiah.
