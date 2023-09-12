@@ -89,7 +89,7 @@ After this I learned some basic commands for navigating and moving around CintOS
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/365a0783-92ed-4a15-a2fd-4e47a76864fa)
 
-
+* **history -c** - Clears the bash_history 
 
 
 
