@@ -77,6 +77,19 @@ After this I learned some basic commands for navigating and moving around CintOS
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f7a297ae-c73f-4a7a-a121-7fcd84cf1614)
 
+* **history | head -n 10** - Shows the history of the first ten commands I used saved in the history file. Alternatively history -n 10 would show the last 10 commands I used.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/2ce19ddf-10d2-4fab-8ce2-21cb9a5d2e66)
+
+* **ls -la ~** - Shows hidden files within a directory.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a1be9ae9-212b-4d43-9d09-0757bbb3c3b0)
+
+* **cat .bash_history** - Concatenate (cat) is used to view the content of a file. In this case it is used to view the bash_history file. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/365a0783-92ed-4a15-a2fd-4e47a76864fa)
+
+
 
 
 
