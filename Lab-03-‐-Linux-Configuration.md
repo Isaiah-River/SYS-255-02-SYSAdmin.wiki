@@ -28,9 +28,7 @@ I then remote accessed into my dhcp01-isaiah VM from my wks01-isaiah VM using th
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/628134a9-da18-4083-84bb-56a9dac74ad9)
 
-
-
-
+***
 
 After this I learned some basic commands for navigating and moving around CintOS.
 
@@ -101,9 +99,7 @@ After this I learned some basic commands for navigating and moving around CintOS
 
 * **cp filename.txt /home/username/Documents**
 
-
-
-
+***
 
 Some additional things not touched on in this lab:
 
