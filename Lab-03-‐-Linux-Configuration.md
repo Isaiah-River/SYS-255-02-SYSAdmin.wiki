@@ -49,7 +49,7 @@ After this I learned some basic commands for navigating and moving around CintOS
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b4a83ea4-0d67-4d81-b0fa-5b24d4095bca)
 
-* **cd ~** - Shortcuts back to the home directory.
+* **cd ~ ** - Shortcuts back to the home directory.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ad65bef6-c4fe-486a-a66e-84cd03e84844)
 
