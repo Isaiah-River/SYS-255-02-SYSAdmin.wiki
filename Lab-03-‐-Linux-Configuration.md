@@ -94,4 +94,24 @@ After this I learned some basic commands for navigating and moving around CintOS
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/cfad240d-ca87-469d-af55-f37f0830168e)
 
+* **cp filename.txt /home/username/Documents**
+
+Some additional things not touched on in this lab:
+
+* **touch filename** - Creates a file in the present working directory.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/e21fb045-98bf-4769-a183-866933e02eae)
+
+* **rm filename** - Removes a file in the present working directory. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/4c44ca1a-6601-4500-87fd-65a8273503b5)
+
+* **cp filename directory** - Copies a file from the present working directory to another directory.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/62a6749c-7d7f-4ac6-a223-0b98bb9a19d9)
+
+* **mv filename directory** - Moves a file from the present working directory to another directory
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/13cb1a53-bec4-4ea4-9e20-0a8dac35ebce)
+
 
