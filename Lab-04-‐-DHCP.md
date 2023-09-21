@@ -40,14 +40,19 @@ I then stopped my Wireshark capture, and used the filter udp.port==67 to find pa
 
 After this I went back into my configuration files for my DHCP server, and added the lines:
 
-   default-lease-time 3600; 
+       default-lease-time 3600; 
 
-   max-lease-time 14400;
+       max-lease-time 14400;
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b4e4f99a-262c-4d57-9723-cacef767250d)
 
 I then went and restarted my DHCP server.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/92f6af76-2e7e-4c3f-a7c0-016591a53ed6)
+
+After this I confirmed that this is working by resetting my lease using ipconfig /release and ip config /renew and finally ipconfig /all to see that my lease in fact expires after an hour.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/df743da0-cba5-4e90-9fc2-1d23dc7c1502)
+
 
 
