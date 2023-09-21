@@ -20,5 +20,7 @@ I then used the command firewall-cmd --add-service=dhcp --permanent to permanent
 
 Now that I've installed, configured, and allowed DHCP through the firewall, I went to WKS virtual machine, and set my IPv4 configuration to use dynamic addressing.
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/97ff71b0-da60-4cc2-8b37-33f114e93fd9)
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/59319eb5-37ee-4d69-b43d-b4692a7b9878)
+
+
 
