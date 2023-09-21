@@ -22,5 +22,17 @@ Now that I've installed, configured, and allowed DHCP through the firewall, I we
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/59319eb5-37ee-4d69-b43d-b4692a7b9878)
 
+After adjusting to dynamic addressing, I used ipconfig /all on my WKS virtual machine to determine that my DHCP settings have worked. As you can see below the IP is set to the first one included in my range from my earlier configuration, as well as the inclusion of the DHCP server address.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d7b82cac-b589-4538-9920-0a3bc06f6322)
+
+After this I find the DHCP log that is associated with WKS request for DHCP information by remote connecting back into DHCP and using the command sudo cat /var/log/messages | grep wks01-isaiah to search for information that includes my wks01 virtual machine.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/9da9a0eb-9e10-4cfe-b11a-9626cb1fb40d)
+
+After this I went to my WKS virtual machine, and started a Wireshark capture in order to try to get a capture of the 4 key DHCP messages. After starting the capture I used the commands ipconfig /release, then I used the command ipconfig /renew and finally used the command ipconfig /all.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/98df8f1e-67c0-429c-83b6-b64c77ed5db8)
+
 
 
