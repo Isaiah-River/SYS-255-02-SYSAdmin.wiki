@@ -40,6 +40,7 @@ I then stopped my Wireshark capture, and used the filter udp.port==67 to find pa
 
 After this I went back into my configuration files for my DHCP server, and added the lines:
 > default-lease-time 3600; 
+
 > max-lease-time 14400;
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b4e4f99a-262c-4d57-9723-cacef767250d)
