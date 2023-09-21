@@ -32,7 +32,20 @@ After this I find the DHCP log that is associated with WKS request for DHCP info
 
 After this I went to my WKS virtual machine, and started a Wireshark capture in order to try to get a capture of the 4 key DHCP messages. After starting the capture I used the commands ipconfig /release, then I used the command ipconfig /renew and finally used the command ipconfig /all.
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/98df8f1e-67c0-429c-83b6-b64c77ed5db8)
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/cfd7e2b6-2a5f-478c-890b-9829286cf4eb)
 
+I then stopped my Wireshark capture, and used the filter udp.port==67 to find packets that use the port for the DHCP server. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/700e704a-2526-4546-8b99-88ade219a0d7)
+
+After this I went back into my configuration files for my DHCP server, and added the lines:
+> default-lease-time 3600; 
+> max-lease-time 14400;
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b4e4f99a-262c-4d57-9723-cacef767250d)
+
+I then went and restarted my DHCP server.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/92f6af76-2e7e-4c3f-a7c0-016591a53ed6)
 
 
