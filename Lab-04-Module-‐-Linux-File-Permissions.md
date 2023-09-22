@@ -22,4 +22,7 @@ I then navigated back to the root folder, and made two directories using  the co
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3a188d0b-5690-45a6-9604-1bdfa9dbdffc)
 
+I then navigated to the newly created marketing folder and created a file using the command touch newproducts.txt
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8bbd586b-8041-4cbf-85d9-60f6fb4ba78a)
 
