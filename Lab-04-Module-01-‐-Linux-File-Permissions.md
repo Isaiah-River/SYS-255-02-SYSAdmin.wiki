@@ -26,3 +26,27 @@ I then navigated to the newly created marketing folder and created a file using 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8bbd586b-8041-4cbf-85d9-60f6fb4ba78a)
 
+I then changed the group for the marketing directory by using the command chgrp marketing /marketing.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b375a1bf-b707-4937-8ee3-e9d3353d0e01)
+
+I then repeated this step for the /management directory. After this I modified the access mode of the /marketing directory so that others could not read, write, or and execute using the command chmod o-rwx /marketing/.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b3348611-971b-426c-af28-bc90c42d05c7)
+
+After this members outside the marketing group, like Alice, were unable to access the file newproducts.txt, while Bob and Fred, who are in the marketing group, could. However neither Bob nor Fred could write this file.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/2a6e49ff-8428-4f66-9fb2-3d054922c146)
+
+In order to resolve this issue and solve the other file access control issues, I had to change the access mode of the file and directories using the command chmod and change ownership of files using the chown command.
+
+**chown** - Used to change the ownership of a file. Example : chown username filename - this would change the owner of filename to username
+
+**chmod** - Used to change the access mode of a directory or file. Example : chmod u+rwx /directory/filename- this would allow the owner of filename contained in directory to be able to read, write, and execute.
+
+Using these commands I set the marketing directory to allow individuals to read, write, and execute within the directory, and others to not have access at all. I repeated this for the management directory. I then set the ownership for newproducts.txt to Fred, and modified its access mode to allow those in the group to read and execute, but not to write, and the owner to be able to read, write, and execute, while others could not access it at all. I then went to the bobreview.txt in the management group and set it so that users in the group could read, write, and execute, while others could not access it (though they did not even have permission to access the directory). I also set the group ownership of newproducts.txt to the marketing group, and the group ownership of bobreview.txt to the management group. Below I've attached screenshots of the various access modes of the files and directories.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/cd220865-ed45-4155-aab6-a5c8981fa6b9)
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/2dce18ff-1fd9-43c4-9d5b-5bcbb961e30a)
+
