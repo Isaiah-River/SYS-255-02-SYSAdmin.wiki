@@ -60,20 +60,21 @@ I then did some looking into several other tech aspects of DHCP, and explored th
 ***
 
 
-**IP Address Assignment** - DHCP dynamically assigns IP addresses to devices within a network when a device is trying to connect to a network, it sends a DHCP request, and the DHCP server responds with an available IP pulled from a pool of IPs with a predefined range.
+**Option Codes** - Option codes are used by DHCP in order to configure additional information to devices. These options can include everything from the lease length, to the domain name, and more.
 
-**Lease Duration** - The lease duration is how long one of these assigned IP addresses will actually be leased out for. In this example below the DHCP server offers a lease for 12 hours.
+**Lease Duration - Option (51)** - The lease duration is how long one of these assigned IP addresses will actually be leased out for. The option code for IP address lease duration is 51. In this example below the DHCP server offers a lease for 12 hours.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7e63492a-8789-4ccd-a22c-2819ffca15b5)
 
-**Dynamic Allocation** - The expiration of IP addresses allows them to return to the pool, which allows for an efficient and effective utilization of IP addresses (the leasing of IPs makes sure that IPs are not stored and used forever).
-
-**Subnet Mask** - DHCP makes use of a subnet masks which define a network's address range, and define which part of an IP is the network and which is the host. In the example below 255.255.255.0 defines a class C subnet mask, where only the last octet are the hosts, while the first three are reserved for the network
+**Subnet Mask - Option (1)** - DHCP makes use of a subnet masks which define a network's address range, and define which part of an IP is the network and which is the host. The option code for the subnet mask is 1. In the example below 255.255.255.0 defines a class C subnet mask, where only the last octet are the hosts, while the first three are reserved for the network
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d33dc097-4739-4291-9001-32f3d07ea6f0)
 
-**Default Gateway** - 
+**Default Gateway - Option (3)** - The default gateway IP is defined in DHCP so that devices are able to route traffic to the router, and outside of the local network. The option code for this is 3. In the example below the router address is assigned as 10.0.5.2.
 
-**DNS Configuration** - 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b2275f38-1b0e-4ffd-afc5-b0f58d6f6eab)
 
-**Option Codes** - 
+**DNS Configuration - Option (6)** -  The DNS server addresses can also be configured in DHCP which allows for devices to resolve domain names to IP addresses. The option code for this is 6. In the example the IP address for my DNS server is 10.0.5.5
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/2124a219-2466-43de-9848-1d2f12e17ab6)
+
