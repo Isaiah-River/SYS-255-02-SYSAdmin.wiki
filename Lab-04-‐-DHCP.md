@@ -78,3 +78,8 @@ I then did some looking into several other tech aspects of DHCP, and explored th
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/2124a219-2466-43de-9848-1d2f12e17ab6)
 
+**Parameter Request List - Option (55)** - The parameter request list is used by the DHCP client in order to request specific configuration parameters, or options, such as the one's listed above. The option code for this is 55. In the example below you can see the DHCP client requesting a whole range of various options. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7bb54cc5-c164-4eba-8f71-a996f2f6a255)
+
+
