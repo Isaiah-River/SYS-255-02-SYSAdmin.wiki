@@ -54,5 +54,26 @@ After this I confirmed that this is working by resetting my lease using ipconfig
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/df743da0-cba5-4e90-9fc2-1d23dc7c1502)
 
+I then did some looking into several other tech aspects of DHCP, and explored their contents in my earlier Wireshark capture.
 
 
+***
+
+
+**IP Address Assignment** - DHCP dynamically assigns IP addresses to devices within a network when a device is trying to connect to a network, it sends a DHCP request, and the DHCP server responds with an available IP pulled from a pool of IPs with a predefined range.
+
+**Lease Duration** - The lease duration is how long one of these assigned IP addresses will actually be leased out for. In this example below the DHCP server offers a lease for 12 hours.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7e63492a-8789-4ccd-a22c-2819ffca15b5)
+
+**Dynamic Allocation** - The expiration of IP addresses allows them to return to the pool, which allows for an efficient and effective utilization of IP addresses (the leasing of IPs makes sure that IPs are not stored and used forever).
+
+**Subnet Mask** - DHCP makes use of a subnet masks which define a network's address range, and define which part of an IP is the network and which is the host. In the example below 255.255.255.0 defines a class C subnet mask, where only the last octet are the hosts, while the first three are reserved for the network
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d33dc097-4739-4291-9001-32f3d07ea6f0)
+
+**Default Gateway** - 
+
+**DNS Configuration** - 
+
+**Option Codes** - 
