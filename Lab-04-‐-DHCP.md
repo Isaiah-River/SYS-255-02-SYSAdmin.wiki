@@ -62,6 +62,10 @@ I then did some looking into several other tech aspects of DHCP, and explored th
 
 **Option Codes** - Option codes are used by DHCP in order to configure additional information to devices. These options can include everything from the lease length, to the domain name, and more.
 
+**DHCP Message Type - Option (53)** - The DHCP message type is essentially what stage of DHCP a certain "message" is at, whether its the release (which has a value of 7), discover (which has a value of 1), offer (which has a value of 2), request (which has a value of 3), or acknowledgement (which has a value of 6). This uses the option code 53. In the example below the message type is a offer.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/095343ba-fad3-4c00-8d71-abfc7777ae56)
+
 **Lease Duration - Option (51)** - The lease duration is how long one of these assigned IP addresses will actually be leased out for. The option code for IP address lease duration is 51. In this example below the DHCP server offers a lease for 12 hours.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7e63492a-8789-4ccd-a22c-2819ffca15b5)
