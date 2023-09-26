@@ -26,4 +26,17 @@ After this I logged onto my wks01 VM with my newly created alice account. I was 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/9bdb49ac-c81a-4a69-a9ac-650b464588f8)
 
+After this I created a computer policy to disable the previously logged on users feature. I started by going into Group Policy Management and creating a GPO under my SYS255 > Computers OU. Similar to before I set the security filtering to Domain Computers, and removed authenticated users. I then went under computer configurations to find "Do not display last user name."
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3c61c0cb-042b-4b50-9c3c-babc35c0853f)
+
+I then made sure to enable this policy.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/9d1fdcab-bb0b-47ad-9693-6277ca5a22f7)
+
+After this I started an elevated command prompt on wks01 and used the commands gpupdate /force and then gpresult /scope computer /r. The first command updated the group policies, and the second one showed the applied group polices.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/638d2a77-f91f-43d4-9946-38ffc3f06a1d)
+
+
 
