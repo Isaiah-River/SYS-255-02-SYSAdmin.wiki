@@ -38,5 +38,6 @@ After this I started an elevated command prompt on wks01 and used the commands g
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/638d2a77-f91f-43d4-9946-38ffc3f06a1d)
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b4fff5cf-7fd2-4a40-bbbd-b3c528453556)
 
 
