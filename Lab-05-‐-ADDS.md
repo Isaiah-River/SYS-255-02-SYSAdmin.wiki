@@ -40,4 +40,6 @@ After this I started an elevated command prompt on wks01 and used the commands g
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b4fff5cf-7fd2-4a40-bbbd-b3c528453556)
 
+For the end of the lab I created a detailed plan for finishing my assessment on Tuesday in a timely manner. I started by creating a bookmark folder with links to all my assignments and tech journals split into five parts. After this I created the following diagram to lay out my various parts I have to complete for each part of my lab.
 
+![SYSAdmin Assesment drawio](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8349f418-cf43-4eb0-ae00-9207127ea574)
