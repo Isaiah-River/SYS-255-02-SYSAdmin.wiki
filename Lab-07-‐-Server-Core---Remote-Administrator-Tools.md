@@ -7,3 +7,5 @@ I then updated my hostname to `FS01-isaiah`, domain, IP, default gateway, DNS as
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a20d9167-971f-429a-9868-b59c19790a83)
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/32b55f5e-0b28-48f5-b6cc-7e27b36cb156)
+
+After a restart, I pressed escape to sign in as another user, and logged into my isaiah.river-adm account, and went back to sconfig to screenshot a deliverable for the lab. After this I signed into my AD02 VM and went to add the File Server Resource Manager Tools feature. I did this by going to the add roles and features wizard, and continuing until I skipped over server roles, and into the features tab. Here I went under `Remote Server Administration Tools > Role Administration Tools > File Services Tools > File Server Resource Manager Tools`.
