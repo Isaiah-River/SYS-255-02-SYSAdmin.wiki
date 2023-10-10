@@ -13,3 +13,7 @@ After a restart, I pressed escape to sign in as another user, and logged into my
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7e14d04a-c79a-4d27-b530-9b4cdcfe48ce)
 
 I then navigated to Active Directory Users and Computers, and under my isaiah.local domain created the organizational unit `SYS-255` in which under I created three more OUs, `Computers`, `Users`, and `Groups`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8e6075d5-c5be-4f98-92b0-7ae2b0b5a2a4)
+
+I then added a new global security group to `Groups` named `Sales-Users`.
