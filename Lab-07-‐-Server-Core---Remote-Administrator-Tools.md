@@ -48,10 +48,13 @@ I then swapped users to the Bob account. and used the command `dir \\FS01-isaiah
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/99372b01-3598-4e0a-8b79-f6bbac01795c)
 
-I then did some research into how to map a drive letter to a directory using group policies. In order to do this I had to go into group policy manager, where I created a GPO named `Users - Mapped Drives` under my Group Policy Objects OU. I then right clicked it and edited the GPO. I then navigated to `User Configuration > Preferences > Windows Settings > Drive Maps` and right clicked Drive Maps and clicked New. I then filled in the location of the directory, and selected the drive letter S.
+I then did some research into how to map a drive letter to a directory using group policies. In order to do this I had to go into Group Policy Manager, where I created a GPO named `Users - Mapped Drives` under my Group Policy Objects OU. I then right clicked it and edited the GPO. I then navigated to `User Configuration > Preferences > Windows Settings > Drive Maps` and right clicked Drive Maps and clicked New. I then filled in the location of the directory, and selected the drive letter S.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ffeb8170-4365-4aae-ba30-33484251b9ba)
 
-I then wen the common tab and checked `Run in logged-on user's security context (user policy option)`, and `Item-level targeting`. I then clicked targeting and clicked New Item and added an Organizational Unit, and set the target to the SYS-255 OU.
+I then went the common tab and checked `Run in logged-on user's security context (user policy option)`, and `Item-level targeting`. I then clicked targeting and clicked New Item and added an Organizational Unit, and set the target to the SYS-255 OU. After this I went back to Group Policy Manager, and went to the delegations tab, and added the Sales-Users group. I then rebooted wks01 and logged into Alice, opened command prompt and ran the command `gpresults /r` to view the actively applied GPOs, and confirmed that I have access to the drive in file manager.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/11932523-3355-4db5-8985-c22d046832cf)
+
 
 
