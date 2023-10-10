@@ -40,4 +40,18 @@ I then went to Shares under Server Manager, and created a new share with the SMB
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a8f9c0f5-532d-48bf-835c-09f0d62a0a25)
 
+After this I logged into my Alice account, and confirmed I could navigate to `\\FS01-isaiah\Sales`. After this I ran the command `echo "Hi From Alice" > \\FS01-isaiah\sales\hifromalice.txt` to create hifromalice.txt, and then used the command `more \\FS01-isaiah\sales\hifromalice.txt` The first command shows that I can write to the directory, while the second one shows I can read from the directory.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/0f927943-05c6-4638-8974-3b6c07366dfb)
+
+I then swapped users to the Bob account. and used the command `dir \\FS01-isaiah\sales` to try to access the directory which failed.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/99372b01-3598-4e0a-8b79-f6bbac01795c)
+
+I then did some research into how to map a drive letter to a directory using group policies. In order to do this I had to go into group policy manager, where I created a GPO named `Users - Mapped Drives` under my Group Policy Objects OU. I then right clicked it and edited the GPO. I then navigated to `User Configuration > Preferences > Windows Settings > Drive Maps` and right clicked Drive Maps and clicked New. I then filled in the location of the directory, and selected the drive letter S.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ffeb8170-4365-4aae-ba30-33484251b9ba)
+
+I then wen the common tab and checked `Run in logged-on user's security context (user policy option)`, and `Item-level targeting`. I then clicked targeting and clicked New Item and added an Organizational Unit, and set the target to the SYS-255 OU.
+
 
