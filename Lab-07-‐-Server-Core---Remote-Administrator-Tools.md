@@ -1,1 +1,9 @@
-Today's lab involves setting up a file server virtual machine continuing to build from the environment we created through our assessment. I started by creating a snapshot of my unconfigured VM, and then cabled the ethernet. After this I started the computer and set the password for my fileserver using the password `KWPWG501!`. I then needed to configure my VM. To accomplish this I used the command `s config`
+Today's lab involves setting up a file server virtual machine continuing to build from the environment we created through our assessment. I started by creating a snapshot of my unconfigured VM, and then cabled the ethernet. After this I started the computer and set the password for my fileserver using the password `KWPWG501!`. I then needed to configure my VM. To accomplish this I used the command `sconfig`, which gave me a configuration menu.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/364e14b3-0030-41e5-8acc-cd6167142b68)
+
+I then updated my hostname to `FS01-isaiah`, domain, IP, default gateway, DNS as seen below.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a20d9167-971f-429a-9868-b59c19790a83)
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/32b55f5e-0b28-48f5-b6cc-7e27b36cb156)
