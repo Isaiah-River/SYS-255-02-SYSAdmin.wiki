@@ -8,4 +8,8 @@ I then updated my hostname to `FS01-isaiah`, domain, IP, default gateway, DNS as
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/32b55f5e-0b28-48f5-b6cc-7e27b36cb156)
 
-After a restart, I pressed escape to sign in as another user, and logged into my isaiah.river-adm account, and went back to sconfig to screenshot a deliverable for the lab. After this I signed into my AD02 VM and went to add the File Server Resource Manager Tools feature. I did this by going to the add roles and features wizard, and continuing until I skipped over server roles, and into the features tab. Here I went under `Remote Server Administration Tools > Role Administration Tools > File Services Tools > File Server Resource Manager Tools`.
+After a restart, I pressed escape to sign in as another user, and logged into my isaiah.river-adm account, and went back to sconfig to screenshot a deliverable for the lab. After this I signed into my AD02 VM and went to add the File Server Resource Manager Tools feature. I did this by going to Server Manager and then the add roles and features wizard, and continuing until I skipped over server roles, and into the features tab. Here I went under `Remote Server Administration Tools > Role Administration Tools > File Services Tools > File Server Resource Manager Tools`. After installing this, I navigated back to Sever Manager, and right clicked All Servers to add a new server. Here I searched for fs and found my FS01-isaiah VM and added it. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7e14d04a-c79a-4d27-b530-9b4cdcfe48ce)
+
+I then navigated to Active Directory Users and Computers, and under my isaiah.local domain created the organizational unit `SYS-255` in which under I created three more OUs, `Computers`, `Users`, and `Groups`.
