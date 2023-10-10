@@ -20,7 +20,7 @@ I then added a new global security group to `Groups` named `Sales-Users`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3386774f-0366-4776-aa24-6e8e85706713)
 
-The under my newly created `Users` OU I made the two users `Bob` and `Alice`.
+Then under my newly created `Users` OU I made the two users `Bob` and `Alice`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/42bfecbb-371b-4991-a3b4-400f13f253df)
 
