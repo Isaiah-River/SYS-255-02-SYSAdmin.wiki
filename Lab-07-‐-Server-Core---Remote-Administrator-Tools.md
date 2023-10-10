@@ -24,3 +24,20 @@ Then under my newly created `Users` OU I made the two users `Bob` and `Alice`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/42bfecbb-371b-4991-a3b4-400f13f253df)
 
+After this I added `Alice` to the `Sales-Users` group.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a26665fb-21c7-44fd-b050-4b5fe226118d)
+
+After this I went back into Server Manager, and right clicked my FS01-isaiah computer and clicked Add Roles and Features, I then navigated through the wizard to Server Roles, and found and enabled File Server and File Server Resource Manager under `File and Storage Services > File and iSCSI Services`. After installing this I went to my FS01-isaiah VM and ran the Net Shell command `netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/395e8df6-2451-4e63-8534-c79568aa7030)
+
+I then navigated to the File and Storage Services, and under FS01 clicked File Server Resource Manager, and took a screenshot for a deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/80f04f1d-4356-4fef-b898-719609de95f8)
+
+I then went to Shares under Server Manager, and created a new share with the SMB Quick Share option. I then customized the Share path to FS01, set the share name to Sales, and customized the permissions to allow full control for the `Sales-Users` group, and removed access for everyone else.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a8f9c0f5-532d-48bf-835c-09f0d62a0a25)
+
+
