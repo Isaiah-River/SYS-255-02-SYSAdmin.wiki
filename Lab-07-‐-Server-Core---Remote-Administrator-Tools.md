@@ -74,6 +74,6 @@ When mapping our `\\FS01-isaiah\Sales` directory to the `S:\` drive, we simply a
 
 ### What are the differences between NTFS and Share permissions?
 
-
+While both of these permissions serve as a way of limiting access, they each have differences. New Technology File System permissions, or NTFS permissions, are the permissions that are set and used to determine access for data within the NTFS file systems. These permissions affect both local and network users alike. Share permissions on the other hand are used to manage access to files that are shared over a network. These types of permissions do not apply to individuals who log in locally. Share permissions also apply to the whole share, meaning that one cannot "granularly" control access to a shared folder. Share permissions also allow for one to limit how many active connections to a share can be established. When both types of these permissions are in use, least privilege, or the one that is more restrictive, always wins. 
 
 ### What's with Alice & Bob?
