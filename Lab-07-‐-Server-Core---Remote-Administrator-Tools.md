@@ -56,5 +56,8 @@ I then went the common tab and checked `Run in logged-on user's security context
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/11932523-3355-4db5-8985-c22d046832cf)
 
+After screenshotting the results showing the active GPO, I then continued to do some further research on some of the topics we covered in this lab.
 
+***
 
+# Further Research
