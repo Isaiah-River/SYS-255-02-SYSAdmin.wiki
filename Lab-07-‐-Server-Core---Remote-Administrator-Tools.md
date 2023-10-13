@@ -66,8 +66,14 @@ After screenshotting the results showing the active GPO, I then continued to do 
 
 ### What is Netsh?
 
+Network Shell is a command line utility. It allows one to view and configure various network communication server roles and components. In our lab we use the command `netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes`. In this case, the command is used to change a firewall configuration that opens the firewall to allow for management of the file server.
+
 ### What does mapping a drive letter _actually_ do?
 
+When mapping our `\\FS01-isaiah\Sales` directory to the `S:\` drive, we simply are creating a shortcut to a remote directory. This does not actually create a new drive on our computer the way installing another hard drive/solid state drive would. Instead it mimics one of these drives for easy access.
+
 ### What are the differences between NTFS and Share permissions?
+
+
 
 ### What's with Alice & Bob?
