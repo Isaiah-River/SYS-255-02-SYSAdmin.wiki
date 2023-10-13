@@ -1,3 +1,5 @@
+# Main Lab
+
 Today's lab involves setting up a file server virtual machine continuing to build from the environment we created through our assessment. I started by creating a snapshot of my unconfigured VM, and then cabled the ethernet. After this I started the computer and set the password for my fileserver using the password `KWPWG501!`. I then needed to configure my VM. To accomplish this I used the command `sconfig`, which gave me a configuration menu.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/364e14b3-0030-41e5-8acc-cd6167142b68)
