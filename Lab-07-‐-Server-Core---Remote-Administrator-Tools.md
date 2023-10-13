@@ -63,3 +63,11 @@ After screenshotting the results showing the active GPO, I then continued to do 
 ***
 
 # Further Research
+
+### What is Netsh?
+
+### What does mapping a drive letter _actually_ do?
+
+### What are the differences between NTFS and Share permissions?
+
+### What's with Alice & Bob?
