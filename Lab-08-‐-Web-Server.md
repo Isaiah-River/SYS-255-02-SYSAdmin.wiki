@@ -6,9 +6,13 @@ This lab involves setting up a webserver virtual machine and installing Apache. 
 
 ### Part 01 - Configuring web01
 
-### Part 02 -
+### Part 02 - SSH Security
 
-### Part 03 -
+### Part 03 - Running Apache
+
+### Part 04 - PHP 
+
+### Part 05 -  Linux Domain Join
 
 ***
 
