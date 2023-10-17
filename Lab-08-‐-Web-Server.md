@@ -1,6 +1,10 @@
 # Main Lab
 
-### Part 01 -
+### Overview
+
+This lab involves setting up a webserver virtual machine and installing Apache. The end of the lab it goes into some basic PHP scripting.
+
+### Part 01 - Configuring web01
 
 ### Part 02 -
 
