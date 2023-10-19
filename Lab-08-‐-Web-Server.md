@@ -19,6 +19,13 @@ The first part of this lab involved setting up and configuring web01. To do this
 
 After configuring these, I created a new administrator user using the command `useradd isaiah` to create the user 'isaiah'. I then use the command `passwd isaiah` to set a password for the account. I then needed to give the account administrative privlages with the command `usermod -aG wheel isaiah`.
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/929b0d90-508e-46a3-b404-499c5ffe2d7a)
+
+After this I logged into the adm02-isaiah VM, launched DNS manager, and created A and PTR records for web-01-isaiah.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/57bf7b7c-e4ab-4c46-9a64-fad707414777)
+
+
 ### Part 02 - SSH Security
 
 ### Part 03 - Running Apache
