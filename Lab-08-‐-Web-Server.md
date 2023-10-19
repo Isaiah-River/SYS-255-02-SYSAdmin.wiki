@@ -49,6 +49,9 @@ To set up Apache I started by installing the _httpd_ packet using the command `s
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/92a2aaf1-dd25-4bb9-8702-743d23a21fdd)
 
+After this I had to open up the ports 80/tcp and 443/tcp in my firewall. To do this I used the commands `firewall-cmd --zone=public --add-port=80/tcp --permanent` & `firewall-cmd --zone=public --add-port=443/tcp --permanent`
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/e3f7b9b7-c7c8-4694-a695-7eb6ef81f178)
 
 ### Part 04 - PHP 
 
