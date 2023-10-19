@@ -61,7 +61,7 @@ I then used the command `firewall-cmd --list-all` to show the enabled ports.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/5e8df95a-2cd0-415f-a3ea-dd3e5b827485)
 
-I then went to wks02-isaiah, and opened a web browser and connected to http://web01-isaiah to show that I am now able to navigate to my Apache landing page through the hostname.
+I then went to wks02-isaiah, and opened a web browser and connected to `http://web01-isaiah` to show that I am now able to navigate to my Apache landing page through the hostname.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/73582a5c-496f-4a56-ab4e-3b8f02ae3628)
 
@@ -81,17 +81,13 @@ After this it was time to familiarize myself with some PHP. I started by creatin
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c994b691-12dd-4cb9-b322-16d113631127)
 
-After this I created a PHP script that will print the numbers starting from 1 to 10 using a variable created called "num".
+Using vi, I created a PHP script that will print the numbers starting from 1 to 10 using a variable created called "x".
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f4f8b485-81f0-4f90-b3c3-01ca8e269b10)
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/719ada1b-b051-43fd-84c8-4e0f0cec6add)
 
-However, when navigating to web01-isaiah/index.php, I was sadly greeted with just the raw text.
+When navigating to `http://web01-isaiah/index.php` I was greeted with my working PHP script.
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b83ffe56-9e48-4802-8278-f332c997738f)
-
-The fix for this was to enable PHP in my Apache configuration, I did this by first stopping Apache using `systemctl stop httpd` and then using vi to edit the configuration files for Apache using the command `vi /etc/httpd/conf/httpd.conf` where I inserted the line `SetHandler application/x-httpd-php` at the bottom
-
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/bebbab7a-8996-42f4-a1d3-87ee70fe315b)
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d38dec5b-3795-44f3-8bf5-baae5521dfae)
 
 
 ### Part 05 -  Linux Domain Join
