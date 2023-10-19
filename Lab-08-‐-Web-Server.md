@@ -65,7 +65,10 @@ I then went to wks02-isaiah, and opened a web browser and connected to http://we
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/73582a5c-496f-4a56-ab4e-3b8f02ae3628)
 
-After this I created my own landing page by first stopping the httpd service using the command `systemctl stop httpd`, after this I created a html file called index under /var/www/html/index.html using the command `touch /var/www/html/index.html`. I then used vi to edit index.html using the command `vi /var/www/html/index.html`.
+After this I created my own landing page by first stopping the httpd service using the command `systemctl stop httpd`, after this I created a html file called index under /var/www/html/index.html using the command `touch /var/www/html/index.html`. I then used vi to edit index.html using the command `vi /var/www/html/index.html` to add a greeting to the new landing page. I then restarted the httpd services with `systemctl start httpd`, when I reloaded my webpage connected to web01-isaiah, I was greeted by my "fancy" new landing.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b6de8184-3ef6-4a4d-9797-7e38a4260181)
+
 
 ### Part 04 - PHP 
 
