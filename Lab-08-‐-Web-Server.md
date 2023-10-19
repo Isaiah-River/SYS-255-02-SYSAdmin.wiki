@@ -73,6 +73,20 @@ After customizing my Web Server landing page, it was time to move on to installi
 
 ### Part 04 - PHP 
 
+My next move was to install PHP using the command `sudo yum install -y php`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d6da5d0f-76b1-4747-833f-873b1db6a2ae)
+
+After this it was time to familiarize myself with some PHP. I started by creating index.php by using the command `touch /var/www/html/index.php` and then vi /var/www/html/index.php to edit the .php file with vi editor. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c994b691-12dd-4cb9-b322-16d113631127)
+
+After this I created a PHP script that will print the numbers starting from 1 to 10 using a variable created called "num".
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f4f8b485-81f0-4f90-b3c3-01ca8e269b10)
+
+
+
 ### Part 05 -  Linux Domain Join
 
 ***
