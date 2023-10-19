@@ -57,6 +57,14 @@ After this I enabled httpd using the command `systemctl enable httpd` and then u
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/685ea46c-463f-43ae-ad33-c8c9bf302336)
 
+I then used the command `firewall-cmd --list-all` to show the enabled ports. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/5e8df95a-2cd0-415f-a3ea-dd3e5b827485)
+
+I then went to wks02-isaiah, and opened a web browser and connected to http://web01-isaiah to show that I am now able to navigate to my Apache landing page through the hostname.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/73582a5c-496f-4a56-ab4e-3b8f02ae3628)
+
 ### Part 04 - PHP 
 
 ### Part 05 -  Linux Domain Join
@@ -69,3 +77,4 @@ After this I enabled httpd using the command `systemctl enable httpd` and then u
 * What is that ECDSA host key warning I got while using SSH, and how do I resolve it?
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c669d45a-e377-423e-b224-96e7f413aead)
 * How do I clear my PowerShell Window for cleaner screenshots?
+* Why does port 443/tcp not show up on the enabled ports?
