@@ -101,6 +101,11 @@ After this I joined the domain with the command `realm join --user=iasiah.river-
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/0c2024b9-f8b5-494a-9037-6fc084d49a09)
 
+After this I exited out of my SSH connection, and used the command `ssh isaiah.river-adm@isaiah.local@web01-isaiah` to remote connect back into web01-isaiah with my isaiah.river-adm domain account 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/572e3135-3a7f-47c5-9533-302b21978b6a)
+
+
 ***
 
 # Further Research
