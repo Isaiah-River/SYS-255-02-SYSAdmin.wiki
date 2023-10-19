@@ -4,7 +4,7 @@
 
 This lab involves setting up a webserver virtual machine and installing Apache. The end of the lab it goes into some basic PHP scripting.
 
-Objectives:
+**Objectives:**
 * Setup web01
 * Install httpd
 * Configure httpd
