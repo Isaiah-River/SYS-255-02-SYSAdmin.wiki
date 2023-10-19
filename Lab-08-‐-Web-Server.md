@@ -25,6 +25,8 @@ After this I logged into the adm02-isaiah VM, launched DNS manager, and created 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/57bf7b7c-e4ab-4c46-9a64-fad707414777)
 
+I then went back to web01-isaiah, and sent a `control+alt+delete` to restart the VM, and tested connectivity to other computers in the network, google.com, and confirmed that computers on my network could ping web01-isaiah through the hostname. After confirming this I was ready to move on with the lab.
+
 
 ### Part 02 - SSH Security
 
