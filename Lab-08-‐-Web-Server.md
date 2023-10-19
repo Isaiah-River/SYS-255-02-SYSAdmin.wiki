@@ -45,6 +45,11 @@ With SSH secured a little bit better, it was time to move onto installing Apache
 
 ### Part 03 - Running Apache
 
+To set up Apache I started by installing the _httpd_ packet using the command `sudo yum install httpd`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/92a2aaf1-dd25-4bb9-8702-743d23a21fdd)
+
+
 ### Part 04 - PHP 
 
 ### Part 05 -  Linux Domain Join
