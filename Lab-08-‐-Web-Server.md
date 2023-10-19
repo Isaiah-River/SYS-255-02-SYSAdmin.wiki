@@ -37,6 +37,10 @@ After saving the file, I went to my ad02-isaiah VM, and used PowerShell to try t
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/72885ec8-e353-4496-90e1-acc584165540)
 
+After configuring web01-isaiah, and disabling the ability to SSH into the root account, I used SSH to connect to web01-isaiah with my created administrative user account isaiah. I then used the command ping -c1 champlain.edu | grep packet to test connectivity to champlain.edu over one hop, and get the response that includes the string “packet” highlighted.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7b636823-aac1-486d-a90f-fb86f96a2fd2)
+
 ### Part 03 - Running Apache
 
 ### Part 04 - PHP 
