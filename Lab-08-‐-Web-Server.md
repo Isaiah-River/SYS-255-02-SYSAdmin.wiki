@@ -37,7 +37,6 @@ After saving the file, I went to my ad02-isaiah VM, and used PowerShell to try t
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/72885ec8-e353-4496-90e1-acc584165540)
 
-
 ### Part 03 - Running Apache
 
 ### Part 04 - PHP 
@@ -49,3 +48,6 @@ After saving the file, I went to my ad02-isaiah VM, and used PowerShell to try t
 # Further Research
 
 * What does SSH stand for?
+* What is that ECDSA host key warning I got while using SSH, and how do I resolve it?
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c669d45a-e377-423e-b224-96e7f413aead)
+* How do I clear my PowerShell Window for cleaner screenshots?
