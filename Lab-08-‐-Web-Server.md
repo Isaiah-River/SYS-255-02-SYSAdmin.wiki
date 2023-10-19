@@ -29,9 +29,14 @@ I then went back to web01-isaiah, and sent a `control+alt+delete` to restart the
 
 ### Part 02 - SSH Security
 
-With my VM successfully configured with successful connectivity it was time to disable the remote SSH. In order to do this I needed to edit the configuration file for SSH. I did this by using the command `sudo vi /etc/ssh/sshd_config`, and then finding the `#PermitRootLogin yes` and changing the `yes` to `no`. After saving the file, I went to my ad02-isaiah VM, and used PowerShell to try to SSH into the root account using the command `ssh root@web01-isaiah`, which proved to be unsuccessful indicating that the web01-isaiah is no longer permitting login through the root account.
+With my VM successfully configured with successful connectivity it was time to disable the remote SSH. In order to do this I needed to edit the configuration file for SSH. I did this by using the command `sudo vi /etc/ssh/sshd_config`, and then finding the `#PermitRootLogin yes` and changing the `yes` to `no`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/9483fdf5-362e-4c2d-8411-11cc32b62186)
+
+After saving the file, I went to my ad02-isaiah VM, and used PowerShell to try to SSH into the root account using the command `ssh root@web01-isaiah`, which proved to be unsuccessful indicating that the web01-isaiah is no longer permitting login through the root account.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/72885ec8-e353-4496-90e1-acc584165540)
+
 
 ### Part 03 - Running Apache
 
