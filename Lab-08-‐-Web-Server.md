@@ -89,8 +89,17 @@ When navigating to `http://web01-isaiah/index.php` I was greeted with my working
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d38dec5b-3795-44f3-8bf5-baae5521dfae)
 
+With my landing page and index.php working succesfully it was time to join the domain with my web01-isaiah Linux VM.
 
 ### Part 05 -  Linux Domain Join
+
+To start I installed the some several packages with the command `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a218e412-8c12-47ff-92ca-dfab85ecb567)
+
+After this I joined the domain with the command `realm join --user=iasiah.river-adm@isaiah.local isaiah.local`, and then used the command `realm list` to show the realms that my computer is currently connected to. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/0c2024b9-f8b5-494a-9037-6fc084d49a09)
 
 ***
 
