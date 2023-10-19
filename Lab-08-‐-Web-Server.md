@@ -14,7 +14,7 @@ Objectives:
 
 The first part of this lab involved setting up and configuring web01. To do this I first cabled web01 with an LAN connection, and then used the commmand nmtui to configure the IPv4 to be `10.0.5.4`, joined the domain `isaiah.local`, and set the hostname to `web01-isaiah`.
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/5c269cce-5847-46b5-a09f-feedd702cddb)
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/84e1008c-514a-41db-9f43-a80e1c62ad74)
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/19e523e2-5e2b-48ad-98d1-66ff75903db3)
 
 After configuring these, I created a new administrator user using the command `useradd isaiah` to create the user 'isaiah'. I then use the command `passwd isaiah` to set a password for the account. I then needed to give the account administrative privlages with the command `usermod -aG wheel isaiah`.
