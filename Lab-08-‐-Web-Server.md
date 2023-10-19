@@ -105,6 +105,11 @@ After this I exited out of my SSH connection, and used the command `ssh isaiah.r
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/572e3135-3a7f-47c5-9533-302b21978b6a)
 
+After this I went to adm02-isaiah, and launched Active Directory Users and Computers, and navigated to `isaiah.local > Computers` to show that web01-isaiah was in fact added to the domain
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/abf856a4-5cf1-43d0-aa99-4a0720eb036d)
+
+With this working I've completed the lab, leading me to do some further research on some of the further questions posed by the lab.
 
 ***
 
