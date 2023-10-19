@@ -69,6 +69,7 @@ After this I created my own landing page by first stopping the httpd service usi
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b6de8184-3ef6-4a4d-9797-7e38a4260181)
 
+After customizing my Web Server landing page, it was time to move on to installing PHP.
 
 ### Part 04 - PHP 
 
@@ -78,6 +79,7 @@ After this I created my own landing page by first stopping the httpd service usi
 
 # Further Research
 
+* What does PHP stand for? What's it good for?
 * What does SSH stand for?
 * What is that ECDSA host key warning I got while using SSH, and how do I resolve it?
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c669d45a-e377-423e-b224-96e7f413aead)
