@@ -54,6 +54,9 @@ After this I had to open up the ports 80/tcp and 443/tcp in my firewall. To do t
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/e3f7b9b7-c7c8-4694-a695-7eb6ef81f178)
 
 After this I enabled httpd using the command `systemctl enable httpd` and then used the command `systemctl start httpd` to start the service.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/685ea46c-463f-43ae-ad33-c8c9bf302336)
+
 ### Part 04 - PHP 
 
 ### Part 05 -  Linux Domain Join
