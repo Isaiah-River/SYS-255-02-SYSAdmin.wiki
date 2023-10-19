@@ -85,6 +85,13 @@ After this I created a PHP script that will print the numbers starting from 1 to
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f4f8b485-81f0-4f90-b3c3-01ca8e269b10)
 
+However, when navigating to web01-isaiah/index.php, I was sadly greeted with just the raw text.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b83ffe56-9e48-4802-8278-f332c997738f)
+
+The fix for this was to enable PHP in my Apache configuration, I did this by first stopping Apache using `systemctl stop httpd` and then using vi to edit the configuration files for Apache using the command `vi /etc/httpd/conf/httpd.conf` where I inserted the line `SetHandler application/x-httpd-php` at the bottom
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/bebbab7a-8996-42f4-a1d3-87ee70fe315b)
 
 
 ### Part 05 -  Linux Domain Join
