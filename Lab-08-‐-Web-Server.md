@@ -97,7 +97,7 @@ To start I installed the some several packages with the command `sudo yum instal
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a218e412-8c12-47ff-92ca-dfab85ecb567)
 
-After this I joined the domain with the command `realm join --user=iasiah.river-adm@isaiah.local isaiah.local`, and then used the command `realm list` to show the realms that my computer is currently connected to. 
+After this I joined the domain with the command `realm join --user=isaiah.river-adm@isaiah.local isaiah.local`, and then used the command `realm list` to show the realms that my computer is currently connected to. 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/0c2024b9-f8b5-494a-9037-6fc084d49a09)
 
@@ -115,9 +115,8 @@ With this working I've completed the lab, leading me to do some further research
 
 # Further Research
 
-* What does PHP stand for? What's it good for?
-* What does SSH stand for?
-* What is that ECDSA host key warning I got while using SSH, and how do I resolve it?
+### What does PHP stand for? What's it good for?
+### What does SSH stand for?
+### What is that ECDSA host key warning I got while using SSH, and how do I resolve it?
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c669d45a-e377-423e-b224-96e7f413aead)
-* How do I clear my PowerShell Window for cleaner screenshots?
-* Why does port 443/tcp not show up on the enabled ports?
+### Why does port 443/tcp not show up on the enabled ports?
