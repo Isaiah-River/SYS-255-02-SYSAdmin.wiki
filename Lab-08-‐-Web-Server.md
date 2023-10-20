@@ -117,7 +117,7 @@ With this working I've completed the lab, leading me to do some further research
 
 ### What does PHP stand for? What's it good for?
 
-As it turns out PHP is a recursive acronym, standing for <ins>P</ins>HP: Hypertext Preprocessor. _Supposedly_ according to one source it originally meant Personal Home Page
+As it turns out PHP is a recursive acronym, standing for <ins>P</ins>HP: <ins>H</ins>ypertext <ins>P</ins>reprocessor. _Supposedly_ according to one source it originally meant <ins>P</ins>ersonal <ins>H</ins>ome <ins>P</ins>age
 ### What does SSH stand for?
 ### What is that ECDSA host key warning I got while using SSH, and how do I resolve it?
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c669d45a-e377-423e-b224-96e7f413aead)
