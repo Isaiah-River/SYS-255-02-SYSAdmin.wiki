@@ -117,8 +117,13 @@ With this working I've completed the lab, leading me to do some further research
 
 ### What does PHP stand for? What's it good for?
 
-As it turns out PHP is a recursive acronym, standing for <ins>P</ins>HP: <ins>H</ins>ypertext <ins>P</ins>reprocessor. _Supposedly_ according to one source it originally meant <ins>P</ins>ersonal <ins>H</ins>ome <ins>P</ins>age
+As it turns out PHP is a recursive acronym, standing for <ins>P</ins>HP: <ins>H</ins>ypertext <ins>P</ins>reprocessor. _Supposedly_ according to one source it originally meant <ins>P</ins>ersonal <ins>H</ins>ome <ins>P</ins>age. PHP is a HTML-embedded scripting language that borrows a much of its syntax from C, Java, and Perl. The language is used to script websites that are interactive and dynamic. PHP is also utilized all over the internet on nearly all major websites.
+
 ### What does SSH stand for?
+
+SSH stands for <ins>S</ins>ecure <ins>Sh</ins>ell.
+
 ### What is that ECDSA host key warning I got while using SSH, and how do I resolve it?
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c669d45a-e377-423e-b224-96e7f413aead)
+
 ### Why does port 443/tcp not show up on the enabled ports?
