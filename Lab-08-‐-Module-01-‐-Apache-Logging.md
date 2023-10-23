@@ -18,3 +18,32 @@ I then filled out a table with 11 different fields and the results from trying t
 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c7e05aee-fb32-4ffb-89e4-8bbad46ee363)
+# Further Research
+In order to make sense of the information pulled from my `tail -n 3 /var/log/httpd/access_log` command, I had to do some research to find what each field is and means.
+Example Combined Log output:
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d297efa5-d9d3-4bf2-ae12-0f96d9b73609)
+
+## Access Logs Fields
+### Hostname or IP address 
+`%h `→ `127.0.0.1` - This is the IP address or hostname of the client that has made the request.
+### Remote Log Name
+`%l` → `alice` - This is the remote log name or the name used to log in a user. If this field is not in use, the placeholder value `-` will be used.
+### Remote Username
+`%u` → `Alice` - This field is the username of the logged in user, once again a placeholder value `-` will be used if not set.
+### Time and Date
+`%t` → `[06/May/2021:11:26:42 +0200]` - The date and time of the request.
+### Request Method, Route, and Protocol
+`\"%r\`" → `"GET / HTTP/1.1"` - A requests method, route, and protocol.
+### Response Code
+`%>s` → `200` - The HTTP response status code. In this case, the response 200 indicates the request has succeeded.
+### Size of Response
+`%O` → `3477` - The size of the response in bytes.
+### URL of the Referrer
+`\"%{Referer}i\"` → `"-"` - The URL of the referrer. A placeholder value of `-` will be used if not set.
+### User Agent
+`\"%{User-Agent}i\"` -> `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.93 Safari/537.36"` - A whole bunch of information about the User Agent of the client that made the request.
+
+Works Cited:
+
+Isaiah, Ayooluwa. “How to View and Configure Apache Access &amp; Error Logs.”
+> _Better Stack Community, betterstack.com/community/guides/logging/how-to-view-and-configure-apache-access-and-error-logs._ Accessed 23 Oct. 2023. 
