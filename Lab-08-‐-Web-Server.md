@@ -133,5 +133,3 @@ SSH stands for <ins>S</ins>ecure <ins>Sh</ins>ell.
 The command `tail` is used to print the last lines of a file. I used this command in my module for this lab to get the last entries of my Apache access log. 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c562454f-cc8d-4d32-901f-d2360bc05977)
-
-### Content of Apache logs
