@@ -46,4 +46,4 @@ Example Combined Log output:
 Works Cited:
 
 Isaiah, Ayooluwa. “How to View and Configure Apache Access &amp; Error Logs.”
-> _Better Stack Community, betterstack.com/community/guides/logging/how-to-view-and-configure-apache-access-and-error-logs._ Accessed 23 Oct. 2023. 
+    _Better Stack Community, betterstack.com/community/guides/logging/how-to-view-and-configure-apache-access-and-error-logs._ Accessed 23 Oct. 2023. 
