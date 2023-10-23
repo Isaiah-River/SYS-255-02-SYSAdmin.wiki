@@ -125,8 +125,13 @@ SSH stands for <ins>S</ins>ecure <ins>Sh</ins>ell.
 
 ### What is that ECDSA host key warning I got while using SSH, and how do I resolve it?
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c669d45a-e377-423e-b224-96e7f413aead)
+A host key is a cryptographic key that is used in the authentication of computers when using SSH protocol. In this case I've likely misconfigured something when I first tried to connect to web01-isaiah. In order to resolve this I had to remove the Cached key from my wks02-isaiah VM. I did this by using the command `ssh-keygen -R 10.0.5.4`.
 
-### Why does port 443/tcp not show up on the enabled ports?
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/667708d0-4dfc-48ab-97a0-6fcfcea7714d)
+
+After doing this and attempting to SSH into my web01-isaiah VM I no longer ran into the error I was receiving before.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/cac6f289-60cf-4dd8-a18b-6848b2ced4f9)
 
 ### What does the `tail` command do?
 
