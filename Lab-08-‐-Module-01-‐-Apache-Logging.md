@@ -17,3 +17,4 @@ After these attempts, I used the elevated command `tail -n 3 /var/log/httpd/acce
 I then filled out a table with 11 different fields and the results from trying to connect to `web01-isaiah/?test=1` and trying to connect to web01-`isaiah/totallyexist.html`
 
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c7e05aee-fb32-4ffb-89e4-8bbad46ee363)
