@@ -19,7 +19,7 @@ I then filled out a table with 11 different fields and the results from trying t
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c7e05aee-fb32-4ffb-89e4-8bbad46ee363)
 # Further Research
-In order to make sense of the information pulled from my `tail -n 3 /var/log/httpd/access_log` command, I had to do some research to find what each field is and means. Information pulled from [Better Stacks Community](Isaiah, Ayooluwa. “How to View and Configure Apache Access &amp; Error Logs.” Better Stack Community, betterstack.com/community/guides/logging/how-to-view-and-configure-apache-access-and-error-logs. Accessed 23 Oct. 2023. )
+In order to make sense of the information pulled from my `tail -n 3 /var/log/httpd/access_log` command, I had to do some research to find what each field is and means. Information pulled from [Better Stacks Community](https://betterstack.com/community/guides/logging/how-to-view-and-configure-apache-access-and-error-logs/)
 Example Combined Log output:
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d297efa5-d9d3-4bf2-ae12-0f96d9b73609)
 
