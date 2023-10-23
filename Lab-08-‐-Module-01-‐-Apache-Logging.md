@@ -19,7 +19,7 @@ I then filled out a table with 11 different fields and the results from trying t
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c7e05aee-fb32-4ffb-89e4-8bbad46ee363)
 # Further Research
-In order to make sense of the information pulled from my `tail -n 3 /var/log/httpd/access_log` command, I had to do some research to find what each field is and means.
+In order to make sense of the information pulled from my `tail -n 3 /var/log/httpd/access_log` command, I had to do some research to find what each field is and means. Information pulled from [Better Stacks Community](Isaiah, Ayooluwa. “How to View and Configure Apache Access &amp; Error Logs.” Better Stack Community, betterstack.com/community/guides/logging/how-to-view-and-configure-apache-access-and-error-logs. Accessed 23 Oct. 2023. )
 Example Combined Log output:
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d297efa5-d9d3-4bf2-ae12-0f96d9b73609)
 
@@ -43,7 +43,7 @@ Example Combined Log output:
 ### User Agent
 `\"%{User-Agent}i\"` -> `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.93 Safari/537.36"` - A whole bunch of information about the User Agent of the client that made the request.
 
-Works Cited:
+## Works Cited
 
 Isaiah, Ayooluwa. “How to View and Configure Apache Access &amp; Error Logs.”
     _Better Stack Community, betterstack.com/community/guides/logging/how-to-view-and-configure-apache-access-and-error-logs._ Accessed 23 Oct. 2023. 
