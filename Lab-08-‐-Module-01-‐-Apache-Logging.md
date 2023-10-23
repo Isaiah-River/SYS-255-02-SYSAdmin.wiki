@@ -12,3 +12,5 @@ After this I opened up my web browser on wks02, and navigated to `http://web01-i
 After these attempts, I used the elevated command `tail -n 3 /var/log/httpd/access_log` to show the recent entries in the access log file.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3bf6ea9e-7540-418a-9635-6899a2097c70)
+
+
