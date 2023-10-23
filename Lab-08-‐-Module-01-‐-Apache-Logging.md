@@ -1,5 +1,6 @@
 # Main Lab
 ### Overview
+This module focused on looking through the Apache logs analyzing the results. 
 ### Accessing Logs
 To begin I used my ad02 VM to SSH into my web01 VM with my local `isaiah@web01-isaiah` account.
 
