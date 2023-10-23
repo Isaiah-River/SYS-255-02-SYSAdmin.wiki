@@ -127,3 +127,5 @@ SSH stands for <ins>S</ins>ecure <ins>Sh</ins>ell.
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c669d45a-e377-423e-b224-96e7f413aead)
 
 ### Why does port 443/tcp not show up on the enabled ports?
+
+### What does the `tail` command do?
