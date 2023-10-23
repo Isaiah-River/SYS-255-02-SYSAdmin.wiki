@@ -129,3 +129,5 @@ SSH stands for <ins>S</ins>ecure <ins>Sh</ins>ell.
 ### Why does port 443/tcp not show up on the enabled ports?
 
 ### What does the `tail` command do?
+
+The command `tail` is used to print the last lines of a file. I used this command in my module for this lab to get the last entries of my access log
