@@ -15,6 +15,9 @@ I started my fix by reassigning a Static IP to WKS02 so that it is able to commu
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b525c55e-a180-45f6-b7b5-93657f180f27)
 
+I then set up a new A record in DNS manager pointing to to the new IP for wks02-isaiah.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f14b3cea-a27e-4076-af76-b899f13cbc7e)
 
 ### Part 02
 ### Part 03
