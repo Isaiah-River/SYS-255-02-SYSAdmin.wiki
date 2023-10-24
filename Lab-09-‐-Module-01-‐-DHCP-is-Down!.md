@@ -23,19 +23,44 @@ After this I was greeted with a working internet connection.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f60453f7-1401-46e9-bb54-f32cbaaf1e9a)
 
-### Part 02 - Installing and Configuring the DHCP Server in a Workgroup
+### Part 02 - Installing the DHCP server on fs01-isaiah
 
 Now that I've resolved the lack of internet temporarily on wks02-isaiah, it was time to install and configure my Windows DHCP Server. In order to install it I used the command `PowerShell` to open up PowerShell on fs01-isaiah, after this I ran the command `Install-WindowsFeature DHCP -IncludeManagementTools` to install DHCP services.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7b7eb481-ecfc-48cc-ad2a-b5310cd9f07f)
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/24191cca-2a20-43df-8858-eeb7969b8341)
-
-
 ### Part 03 - Authorize the DHCP server in Active Directory
 
-### Part 04
+After this I needed to authorize my DHCP server in Active Directory. In order to do this I went to Server Manager on ad02-isaiah, and went to the DHCP tab, and right clicked fs01-isaiah and went to DHCP Manager.
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/5f828c69-f1d6-401b-922c-563e6cd78a92)
+
+I then went to manage authorized servers where I authorized fs01-isaiah.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3b640c91-8dd0-49b3-a1c9-498dff0e1d30)
+
+### Part 04 - Creating and configuring a scope
+
+After authorizing my fs01-isaiah VM I went to DHCP manager, and under IPv4 right clicked and hit New Scope...
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/eb75b2db-9696-4a2a-ae7a-3f55a1478b61)
+
+I then went through the wizard configuring each of the fields properly, giving it a name and description (wksScope, A scope for Workstation computers), a start and end of the scope (10.0.5.150 - 10.0.5.175), a subnet mask (255.255.255.0), a lease duration (1 day, the CentOS default length), default gateway (10.0.5.2), and finally a DNS server (10.0.5.6). After finishing through the wizard I had a new Scope folder created for my wksScope
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8323d0e5-b9c8-42e0-b013-9ee54bc83ddc)
+
+With my scope created, it was time to set my wks02-isaiah back to using DHCP. 
+
+### Part 05 - Configuring wks02-isaiah with DHCP... Again...
+Once again I went back to my IPv4 configuration and set my configuration to automatically assign an address and DNS server. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3abd46ed-72aa-44da-abe0-da447bc090b1)
+
+I then found my lease sent out to wks02-isaiah under Scope [10.0.5.0] > Address Leases.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/569bd268-e0d9-48b4-b5bd-41362bda4bdd)
+
+After accepting and waiting a brief moment I was greeted with internet once again.
 ***
 
 # Further Research
