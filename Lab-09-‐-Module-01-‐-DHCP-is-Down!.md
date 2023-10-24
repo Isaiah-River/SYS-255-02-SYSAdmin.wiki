@@ -19,8 +19,21 @@ I then set up a new A record in DNS manager pointing to to the new IP for wks02-
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f14b3cea-a27e-4076-af76-b899f13cbc7e)
 
-### Part 02
-### Part 03
+After this I was greeted with a working internet connection.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f60453f7-1401-46e9-bb54-f32cbaaf1e9a)
+
+### Part 02 - Installing and Configuring the DHCP Server in a Workgroup
+
+Now that I've resolved the lack of internet temporarily on wks02-isaiah, it was time to install and configure my Windows DHCP Server. In order to install it I used the command `PowerShell` to open up PowerShell on fs01-isaiah, after this I ran the command `Install-WindowsFeature DHCP -IncludeManagementTools` to install DHCP services.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7b7eb481-ecfc-48cc-ad2a-b5310cd9f07f)
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/24191cca-2a20-43df-8858-eeb7969b8341)
+
+
+### Part 03 - Authorize the DHCP server in Active Directory
+
 ### Part 04
 
 ***
