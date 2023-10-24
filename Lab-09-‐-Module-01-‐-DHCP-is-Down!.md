@@ -60,7 +60,12 @@ I then found my lease sent out to wks02-isaiah under Scope [10.0.5.0] > Address 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/569bd268-e0d9-48b4-b5bd-41362bda4bdd)
 
-After accepting and waiting a brief moment I was greeted with internet once again.
+After this I went back and removed my A and PTR records from DNS manager, and then went to the properties for my new scope. Here I went to my DNS settings and enabled DNS to update both A and PTR records.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b9b74a7e-bb63-4f4e-b0d6-358b4cd89c2b)
+
+After this I once again had internet, and an IP address automatically assigned through DHCP.
+
 ***
 
 # Further Research
