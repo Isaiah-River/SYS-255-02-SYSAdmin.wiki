@@ -66,6 +66,9 @@ After this I went back and removed my A and PTR records from DNS manager, and th
 
 After this I once again had internet, and an IP address automatically assigned through DHCP.
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/6b4be746-279a-4757-be0f-35d0023b44dd)
+
+
 ***
 
 # Further Research
