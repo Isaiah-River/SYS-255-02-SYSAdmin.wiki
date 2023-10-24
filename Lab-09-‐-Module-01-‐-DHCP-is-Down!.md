@@ -11,7 +11,11 @@ When I opened up my wks02-isaiah VM I was greeted with a lack of internet as see
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ae8e1976-e9f6-4fc7-a8e5-10f598d41448)
 
-I started my fix by reassigning a Static IP to WKS02 so that it is able to communicate with the web and server. In order to do so I went into my IPv4 properties and changed 
+I started my fix by reassigning a Static IP to WKS02 so that it is able to communicate with the web and server. In order to do so I went into my IPv4 properties and changed them back to static settings similar to what I had prior to setting up DHCP.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b525c55e-a180-45f6-b7b5-93657f180f27)
+
+
 ### Part 02
 ### Part 03
 ### Part 04
