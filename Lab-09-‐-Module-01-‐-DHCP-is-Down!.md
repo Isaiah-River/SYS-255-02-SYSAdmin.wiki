@@ -1,7 +1,9 @@
 # Main Lab
 ### Overview
 My DHCP server has been stolen! This module focuses on resolving this issue and moving my DHCP server to my Windows fs01-isaiah VM.
+
 **Objectives:**
+
 * Deploy DHCP on a Windows member server that works EXACTLY the same as the old server did.
 ### Part 01 - Temporarily Assign Static IP to wks02-isaiah
 When I opened up my wks02-isaiah VM I was greeted with a lack of internet as seen below.
