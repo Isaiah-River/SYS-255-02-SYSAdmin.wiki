@@ -80,6 +80,10 @@ After this I used the command `mkdir -p bashtuff/{dira,dirb,dirc}/sub1/sub2` to 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ff5bf8ad-7fee-4341-b355-a38545ef3147)
 
+### Part 05 - Loops
+
+I then worked with some loop scripting.
+
 ***
 
 # Further Research
