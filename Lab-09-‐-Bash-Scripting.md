@@ -36,10 +36,17 @@ After this I familarized myself more with the history command. I started by echo
 
 ### Part 02 - Creating My First Script.
 
-After finishing with some familiarization, it was time to create my first script. In order to do this I used the command `touch info.sh` to make a file called `info.sh`, and then used to command vi info.sh to edit it with vi editor.
+After finishing with some familiarization, it was time to create my first script. In order to do this I used the command `touch info.sh` to make a file called `info.sh`, and then used to command `nano info.sh` to edit it with nano editor.
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/4cc275da-da66-4e4f-9696-a9d213f58f29)
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/42a31162-e667-4657-812d-189f311b02c0)
 
+I then copied the script provided in the lab document, providing three bits of information with the `uname -a`, `cat /etc/redhat-release`, and finally `w` commands.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a9fcbb11-bbdb-4160-842c-ef844ba0e5e0)
+
+After saving my script I was able to invoke it with the command `bash info.sh`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/dda6d3cd-ecd6-4fb3-a97c-d46dc98313e4)
 
 ***
 
