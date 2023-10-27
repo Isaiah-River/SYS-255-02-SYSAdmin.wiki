@@ -82,7 +82,14 @@ After this I used the command `mkdir -p bashtuff/{dira,dirb,dirc}/sub1/sub2` to 
 
 ### Part 05 - Loops
 
-I then worked with some loop scripting.
+After getting some experience with brackets, it was time I worked with some loop scripting. I started by just familiarizing myself with loops using the command `seq 1 10` to print out the numbers 1-10. After this I used a for loop with the command `for i in $(seq 1 10); do echo num:$i`; done to echo the string `num:` followed by each interval in `seq 1 10`
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/69435c89-1ad8-404b-af21-e68f61585461)
+
+After this I converted this into a script. Where the once was semicolons has been replaced with newlines, and I am using a do statement similar to how I would in other coding languages.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/80bb58c2-fdf4-410d-a307-45f66250d2fd)
+
 
 ***
 
