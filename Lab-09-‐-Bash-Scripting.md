@@ -23,6 +23,9 @@ After this I exited out of my elevated state, and used the `echo $PATH` command 
 The most notable difference is that while my isaiah account is stored in the `/bin:/` directory, the sudo account is stored in the `/sbin:/` directory.
 
 After this I used the command `ls -la` to see that the `-la` command option is used to view hidden files and directories within linux.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b7f3fc75-e9d4-4959-90a3-86b965774030)
+
 ***
 
 # Further Research
