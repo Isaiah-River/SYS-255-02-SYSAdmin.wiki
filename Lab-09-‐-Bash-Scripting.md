@@ -90,10 +90,19 @@ After this I converted this into a script. Where the once was semicolons has bee
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/80bb58c2-fdf4-410d-a307-45f66250d2fd)
 
+I then changed the permissions so that loop.sh could be executed. I then ran the loop with `./loop.sh`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d03f1423-3f15-4aa5-9588-36be08574db4)
+
+After this it was time to start applying this information and learning to create a script that actually does something. I used a similar code as I did above to create a "Ping Sweeper" that would ping the IPs `192.168.4.1`-`192.168.4.10`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/121fc84b-f037-4806-985a-52ee1a41bf2f)
 
 ***
 
 # Further Research
+
+### Why did I change my PowerShell look?
 
 ### What does Bash stand for?
 
@@ -101,7 +110,7 @@ Bourne Again Shell
 
 ### Where and how do you modify the path for all users?
 
-If you want to modify the path for all users, then you would do so in a file in /etc.  If you are just changing the user's specific environment, then you would do it in configurations located in their home directory.
+If you want to modify the path for all users, then you would do so in a file in /etc.  If you are just changing the user's specific environment, then you would do it in configurations located in their home directory. 
 
 https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
 
