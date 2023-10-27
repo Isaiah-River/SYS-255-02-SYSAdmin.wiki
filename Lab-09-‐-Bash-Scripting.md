@@ -48,6 +48,10 @@ After saving my script I was able to invoke it with the command `bash info.sh`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/dda6d3cd-ecd6-4fb3-a97c-d46dc98313e4)
 
+After this I changed the file permissions of info.sh with the command `chmod +x info.sh` to add the ability to execute the file. This allows the script to be ran with simply the prefix `./`
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/63a7bde1-ae5e-48ee-93cb-77531fbe0353)
+
 ***
 
 # Further Research
