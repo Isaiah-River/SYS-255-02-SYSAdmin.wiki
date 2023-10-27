@@ -67,6 +67,15 @@ After this it was time to make a parsing script rather than a one-liner. I began
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3216bbb4-5c26-4f5b-9be3-02aaa634d2b9)
 
 I then set the permissions to allow parsing.sh to be executed using `chmod +x parsing.sh` and executed the script using `./parsing.sh`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/98bc309c-ffd9-4d6d-8484-057f41ed1ce2)
+
+Part 04 - Brace expansion
+
+After creating my working parsing script, it was time to familiarize myself with working with braces. I started by installing the tree package using the `command sudo yum install tree`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b6447a1e-d96f-4ffb-b372-c65fbba9d5c7)
+
 ***
 
 # Further Research
