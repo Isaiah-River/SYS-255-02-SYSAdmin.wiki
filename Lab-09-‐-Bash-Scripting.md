@@ -62,6 +62,11 @@ After this I pipelined `| grep wheel` onto the end to just pull the wheel groups
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/506d4ff9-3b9f-475e-bf5d-35d4274c1bbd)
 
+After this it was time to make a parsing script rather than a one-liner. I began by using the command `touch parsing.sh` and then opening the script in nano editor with `nano parsing.sh`. I then used a similar one liner to the one before, this time pulling the name, uid, gid, directory, and shell fields from `/etc/passwd`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c6c2f49b-42b4-4f46-a87d-c29018afa174)
+
+I then set the permissions to allow parsing.sh to be executed using `chmod +x parsing.sh`
 ***
 
 # Further Research
