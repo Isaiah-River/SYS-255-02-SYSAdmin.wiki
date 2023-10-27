@@ -52,7 +52,7 @@ After this I changed the file permissions of info.sh with the command `chmod +x 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/63a7bde1-ae5e-48ee-93cb-77531fbe0353)
 
-Part 03 - Parsing Scripts
+### Part 03 - Parsing Scripts
 
 After making my first script it was time to make a parsing script. I used the command `awk -F '[:]' '{print "group:" $1, " groupid:" $3 "members:" $4 }' /etc/group` to pull the first, third, and fourth fields of `/etc/group`.
 
@@ -70,11 +70,15 @@ I then set the permissions to allow parsing.sh to be executed using `chmod +x pa
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/98bc309c-ffd9-4d6d-8484-057f41ed1ce2)
 
-Part 04 - Brace expansion
+### Part 04 - Brace expansion
 
 After creating my working parsing script, it was time to familiarize myself with working with braces. I started by installing the tree package using the `command sudo yum install tree`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b6447a1e-d96f-4ffb-b372-c65fbba9d5c7)
+
+After this I used the command `mkdir -p bashtuff/{dira,dirb,dirc}/sub1/sub2` to see how brackets can be used to run several commands at once. In this example I am creating a directory called `bashstuff` that has three directories under it, each with a subfolder that contains one more subfolder. I then used the command `tree bashstuff/` to see these newly created directories.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ff5bf8ad-7fee-4341-b355-a38545ef3147)
 
 ***
 
