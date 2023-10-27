@@ -54,7 +54,14 @@ After this I changed the file permissions of info.sh with the command `chmod +x 
 
 Part 03 - Parsing Scripts
 
-After making my first script it was time to make a parsing script. I used the command `awk -F '[:]' '{print "group:" $1, " groupid:" $3 "members:" $4 }' /etc/group` to pull the first, third, and fourth fields of `/etc/group`. 
+After making my first script it was time to make a parsing script. I used the command `awk -F '[:]' '{print "group:" $1, " groupid:" $3 "members:" $4 }' /etc/group` to pull the first, third, and fourth fields of `/etc/group`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c6b0293c-ce98-4490-ac15-19889bbd1097)
+
+After this I pipelined `| grep wheel` onto the end to just pull the wheel groups result.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/506d4ff9-3b9f-475e-bf5d-35d4274c1bbd)
+
 ***
 
 # Further Research
