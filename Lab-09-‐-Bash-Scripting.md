@@ -116,6 +116,15 @@ I started this section by installing nmap.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/65e39c05-c419-4e32-bc7f-e880965de2a9)
 
+After a painful process running into issues trying to install nmap, ultimately trying to update yum with `sudo update yum`, and when the failed fixing it with `yum clean all` fixed this issue. I started by just running a quick scan of my network to reaccquaint myself with nmap using the command `sudo nmap -sn 10.0.5.0/24`
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/1b913532-02b3-433f-997c-3cffc082e959)
+
+After this I was tasked with the process of creating a script that would ask the user for inputs using the nmap command. I started by creating my nmap.sh script using `touch nmap.sh` After this I configured the script to read three different inputs, an options, a target_ip, and a subnet mask. After this a nmap command processes all three into a scan.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/83da8988-4761-4e89-8d9b-db5bdca8c5da)
+
+
 **
 
 # Further Research
