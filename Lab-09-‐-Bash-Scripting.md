@@ -6,7 +6,7 @@ This lab serves as an introduction to BASH scripting, walking through the creati
 * 
 ***
 
-### Part 01 -
+### Part 01 - Pre-lab Familiarization
 
 I began by using the string of commands on wks02-isaiah: `Write-Host ; Write-Host "Who is logged in atm" ; whoami ; Write-Host ; echo "Which OS is this on atm?" ; hostname ; Write-Host` to show the user and domain that I am logged in as, as well as the hostname of wks02-isaiah. After this I remote connected to my isaiah account on web01-isaiah. After this I used the string of elevated commands `echo ; echo "What is the version of BASH atm?" ; bash -version ; echo ; echo "Where is BASH's file path?" ; which bash ; echo` to show the current version of BASH and its file path. 
 
@@ -25,6 +25,21 @@ The most notable difference is that while my isaiah account is stored in the `/b
 After this I used the command `ls -la` to see that the `-la` command option is used to view hidden files and directories within linux.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b7f3fc75-e9d4-4959-90a3-86b965774030)
+
+After this I familiarized myself with using tab autocompletion to make typing my commands easier. For example typing the command `cd /usr/share/firewalld/` can be made easier by typing `/u` and pressing `tab` to make `/usr/`, `sh` + `tab` to make /share/, and finally `fire` + `tab` to make /firewalld/
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7f87e2e5-6f4a-4b24-8faa-9303373725f6)
+
+After this I familarized myself more with the history command. I started by echoing the Enviornment Variable $HISTSIZE with the command `echo $HISTSIZE` to see how many history commands are stored.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/866b4a6d-94d2-4cc8-9438-8b24336d99c5)
+
+### Part 02 - Creating My First Script.
+
+After finishing with some familiarization, it was time to create my first script. In order to do this I used the command `touch info.sh` to make a file called `info.sh`, and then used to command vi info.sh to edit it with vi editor.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/4cc275da-da66-4e4f-9696-a9d213f58f29)
+
 
 ***
 
