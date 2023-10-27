@@ -120,7 +120,8 @@ After a painful process running into issues trying to install nmap, ultimately t
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/1b913532-02b3-433f-997c-3cffc082e959)
 
-After this I was tasked with the process of creating a script that would ask the user for inputs using the nmap command. I started by creating my nmap.sh script using `touch nmap.sh` After this I configured the script to read three different inputs, an options, a target_ip, and a subnet mask. After this a nmap command processes all three into a scan.
+After this I was tasked with the process of creating a script that would ask the user for inputs using the nmap command. I started by creating my nmap.sh script using `touch nmap.sh` After this I configured the script to read three different inputs, an options, a target_ip, and a subnet mask. After this a nmap command processes all three into a scan. In my case I use a quick scan input of `-sn`, the target IP address of my network of `10.0.5.0`, and finally the subnet mask `/24`.
+
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/83da8988-4761-4e89-8d9b-db5bdca8c5da)
 
