@@ -21,6 +21,8 @@ After this I exited out of my elevated state, and used the `echo $PATH` command 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/24bbeeb8-296d-4dbe-b406-9e930fd99c61)
 
 The most notable difference is that while my isaiah account is stored in the `/bin:/` directory, the sudo account is stored in the `/sbin:/` directory.
+
+After this I used the command `ls -la` to see that the `-la` command option is used to view hidden files and directories within linux.
 ***
 
 # Further Research
@@ -34,4 +36,6 @@ Bourne Again Shell
 If you want to modify the path for all users, then you would do so in a file in /etc.  If you are just changing the user's specific environment, then you would do it in configurations located in their home directory.
 
 https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
+
+
 
