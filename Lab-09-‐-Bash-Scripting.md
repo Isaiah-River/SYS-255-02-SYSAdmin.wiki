@@ -16,6 +16,11 @@ After this I familiarized myself with the PATH Environment Variable, which tells
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/89b31681-f0c4-484e-bfbe-1da77b393ee1)
 
+After this I exited out of my elevated state, and used the `echo $PATH` command to compare the results with the example above.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/24bbeeb8-296d-4dbe-b406-9e930fd99c61)
+
+The most notable difference is that while my isaiah account is stored in the `/bin:/` directory, the sudo account is stored in the `/sbin:/` directory.
 ***
 
 # Further Research
@@ -23,3 +28,10 @@ After this I familiarized myself with the PATH Environment Variable, which tells
 ### What does Bash stand for?
 
 Bourne Again Shell
+
+### Where and how do you modify the path for all users?
+
+If you want to modify the path for all users, then you would do so in a file in /etc.  If you are just changing the user's specific environment, then you would do it in configurations located in their home directory.
+
+https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
+
