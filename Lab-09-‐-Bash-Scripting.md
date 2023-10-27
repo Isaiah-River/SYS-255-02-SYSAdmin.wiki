@@ -52,6 +52,9 @@ After this I changed the file permissions of info.sh with the command `chmod +x 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/63a7bde1-ae5e-48ee-93cb-77531fbe0353)
 
+Part 03 - Parsing Scripts
+
+After making my first script it was time to make a parsing script. I used the command `awk -F '[:]' '{print "group:" $1, " groupid:" $3 "members:" $4 }' /etc/group` to pull the first, third, and fourth fields of `/etc/group`. 
 ***
 
 # Further Research
