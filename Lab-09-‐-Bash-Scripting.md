@@ -110,6 +110,11 @@ After this went back and modified my pingsweeper.sh script to take an input. In 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/efed1ae4-e27f-4f7e-8c8f-c0422d325ef2)
 
+### Part 06 - nmap Script
+
+I started this section by installing nmap.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/65e39c05-c419-4e32-bc7f-e880965de2a9)
 
 **
 
