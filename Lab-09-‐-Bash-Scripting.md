@@ -106,7 +106,13 @@ After this I created a script that would do something similar with nslookup, onl
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/9ad6ed58-ddcb-4868-99ea-76c5716b47ed)
 
+After this went back and modified my pingsweeper.sh script to take an input. In my case I set it up so that it would take the network address as a prefix before trying the IPs 1-10. In the case below I tried my network address of `10.0.5.`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/efed1ae4-e27f-4f7e-8c8f-c0422d325ef2)
+
+
 **
+
 # Further Research
 
 ### Why did I change my PowerShell look?
