@@ -96,10 +96,17 @@ I then changed the permissions so that loop.sh could be executed. I then ran the
 
 After this it was time to start applying this information and learning to create a script that actually does something. I used a similar code as I did above to create a "Ping Sweeper" that would ping the IPs `192.168.4.1`-`192.168.4.10`.
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/121fc84b-f037-4806-985a-52ee1a41bf2f)
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/4916fd61-4bff-4dd9-a048-f122847482af)
 
-***
+Once again I had to change the permissions allowing for the script to execute, then I ran the script.
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b221a85c-f9f3-401e-9bf8-3faebaba7632)
+
+After this I created a script that would do something similar with nslookup, only returning the successful nslookups. I started by creating a new variable called `ip` and setting it equal to `10.0.5.$i` so that it will pull the ten different IPs. I then I used an if statement to check if there was not a standard error within each nslookup for each IP using the expression `2>&1`. For each of these lines without issues the script runs an nslookup. Once I finished this script, I changed its permissions and ran it.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/9ad6ed58-ddcb-4868-99ea-76c5716b47ed)
+
+**
 # Further Research
 
 ### Why did I change my PowerShell look?
