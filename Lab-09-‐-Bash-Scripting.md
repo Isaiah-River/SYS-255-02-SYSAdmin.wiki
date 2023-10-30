@@ -134,15 +134,22 @@ After this I was tasked with the process of creating a script that would ask the
 
 ### Why did I change my PowerShell look?
 
+Nano was giving me some odd issues when writing where the line would be broken in odd places, and would break further if I had to use the backspace
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/12a6a295-8773-4aa9-9529-df881a89700c)
+
+In order to fix this I just used vi instead, but the issue here is that the text that was blue nearly impossible to see in the blue background of powershell, and the red text was hard on the eyes to read.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/b8e58949-8c68-4e41-8b10-dea87e2fa87a)
+
+While the white background with black text is kind of boring, it resolves this issue. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8482a010-1da5-4c7a-af1d-346777048797)
+
 ### What does Bash stand for?
 
 Bourne Again Shell
 
-### Where and how do you modify the path for all users?
+### What's with the expression `2>&1`? Why did I use it in my lab?
 
-If you want to modify the path for all users, then you would do so in a file in /etc.  If you are just changing the user's specific environment, then you would do it in configurations located in their home directory. 
-
-https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
-
-
-
+The `1` within `2>&1` denotes standard output (`stdout`), while the 2 denotes standard error (`stderr`). The `>` sign is used for redirecting in command line, and & indicates that what follows and precedes is a descriptor for the file, and not a filename. If the expression was `2>1`, bash would interpret directing `stdout` to a file named `1`. Putting this all together means that the expression `stdout` will essentially be directed to `stderr`. `/Dev/Null` is a virtual device that discards any data or information sent to it. In my case I am essentially tossing out the failed results from `nslookup`. Now is this the best or most simple way of only pulling the correct answers? Probably not, but I was struggling to find resources to help me script this problem. When I found the `2>&1` solution it seemed to work, but I had to do a deeper dive to better understand what's actually going on under the hood.
