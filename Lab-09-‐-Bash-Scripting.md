@@ -148,7 +148,7 @@ While the white background with black text is kind of boring, it resolves this i
 
 ### What does Bash stand for?
 
-Bourne Again Shell
+<ins>B</ins>ourne <ins>A</ins>gain <ins>Sh</ins>ell
 
 ### What's with the expression `2>&1`? Why did I use it in my lab?
 
