@@ -3,7 +3,12 @@
 This lab serves as an introduction to BASH scripting, walking through the creation of several scripts.
 
 **Objectives**
-* 
+* Familiarize ourselves with BASH.
+* Begin with some basic scripting.
+* Create a parsing script.
+* Make a pingsweeper and nslookup script with loops.
+* Install nmap, and create a nmap script.
+
 ***
 
 ### Part 01 - Pre-lab Familiarization
@@ -30,7 +35,7 @@ After this I familiarized myself with using tab autocompletion to make typing my
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7f87e2e5-6f4a-4b24-8faa-9303373725f6)
 
-After this I familarized myself more with the history command. I started by echoing the Enviornment Variable $HISTSIZE with the command `echo $HISTSIZE` to see how many history commands are stored.
+After this I familiarized myself more with the history command. I started by echoing the Environment Variable $HISTSIZE with the command `echo $HISTSIZE` to see how many history commands are stored.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/866b4a6d-94d2-4cc8-9438-8b24336d99c5)
 
