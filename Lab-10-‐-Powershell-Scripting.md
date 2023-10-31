@@ -41,6 +41,9 @@ After finishing some familiarization work, it was time get acquainted with scrip
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d6774ce3-fd9b-410b-9d7f-3281283178c5)
 
+After this I had some issues that I resolved by simply manually creating my `servers.ps1` script. To do this I used the command `notepad servers.ps1`, and filled it with the content from above. After that I had to allow scripts to run using the command `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` and selecting yes. after this I could run my script by using the command `.\servers.ps1`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/544d11d8-8099-4a58-b965-ab0778ead96b)
 
 
 ***
