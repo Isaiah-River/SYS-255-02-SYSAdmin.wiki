@@ -6,7 +6,20 @@ This lab overall is similar to our Linux BASH scripting lab, but this time we wi
 
 ***
  
-### Part 01 -
+### Part 01 - Introduction to PowerShell Commands and Aliases
+
+I started the lab by launching PowerShell from wks02-isaiah. After this I ran a couple commands to get used to some PowerShell commands, and familiarize myself with aliases which essentially translates Linux commands to PowerShell commands.. I first ran the command `$env:Path` which displays the path string from the environment object. After this I ran the command `cd c:\users ; pwd` to navigate to the `c:\users` directory, and display the present working directory. After this the command `cd ~ ; pwd` first navigates to the "home" directory of `c:\users\isaiah-river-adm` and then prints the present working directory. The final command `history` shows my history of commands.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/44bd4444-bb10-4482-93c1-2b3c3b0d79fe)
+
+After this I tried to familiarized myself with some looping code. In order to do this I used the command `$mypath - $env:Path` to try to set the assignment of `$env:Path` string to the $mypath variable. However this gave me an error saying that "Input string was not in a correct format." so this is something I had to move past and come back to resolve.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7ac2e8c7-6873-424f-8fe4-575f1220759d)
+
+I then got accustomed to the `alias` command. `alias` is used to view the PowerShell cmdlet that is attached to an alias in the example below I use the command `alias dir` to see what cmdlet is actually being used. After this I use the command `alias | findstr Get-ChildItem` to search for all alias that contain the string Get-ChildItem. It appears that `findstr` is similar, if not the same, to how `grep` is used.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ac23f0e3-6e18-4104-b95d-f7484ab9c225)
+
 
 ***
 
