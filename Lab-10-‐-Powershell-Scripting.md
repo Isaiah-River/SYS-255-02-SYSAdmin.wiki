@@ -32,6 +32,9 @@ After this I created another alias with the name `grep` and set its value to `fi
 
 After finishing some familiarization work, it was time get acquainted with scripting in PowerShell. I began by running the command `mkdir scripting ; cd scripting ; notepad servers.txt` to make a directory called `scripting`, open said directory, and then create and open a file called `servers.txt` in notepad. Within notepad I then filled the following websites each into a separate line: `champlain.edu`, `vermont.gov`, and `mcsp.one`.
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/bd685989-9ff9-4663-b695-78812d5eedc8)
+
+
 ***
 
 # Further Research
