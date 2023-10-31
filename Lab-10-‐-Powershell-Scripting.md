@@ -49,6 +49,11 @@ After this I modified my script to instead of just printing the servers, to ping
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3727f922-78ca-4b25-9162-0f0371a7212c)
 
+### Part 03 - Parameters
+
+After configuring and running my loop script, I moved onto working with parameters. I started by essentially building a template parameter script as seen below.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/1aefeab2-5ca7-4c96-8207-60aebb36b220)
 
 ***
 
