@@ -55,6 +55,10 @@ After configuring and running my loop script, I moved onto working with paramete
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/1aefeab2-5ca7-4c96-8207-60aebb36b220)
 
+After this I adapted the script to loop through my `servers.txt` conducting a `Resolve-DnsName`. I did this using the `-Name` and `-Type` parameters, which I defined as `$servers` and `$type`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/84e4bccc-ec8e-425c-be4c-829adcb29962)
+
 ***
 
 # Further Research
