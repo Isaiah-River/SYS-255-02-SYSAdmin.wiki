@@ -24,6 +24,10 @@ After this we went to go make our own alias, however I wanted to be able to save
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7d8bbf32-73c1-443e-bfc8-2abc9b7f6fca)
 
+After this I created another alias with the name `grep` and set its value to `findstr` by inserting the line `Set-Alias -Name grep -value findstr`. I then restarted PowerShell and ran the command `alias | grep Get-ChildItem`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/fe67c7f6-caaa-4eee-907e-557b17082167)
+
 ***
 
 # Further Research
