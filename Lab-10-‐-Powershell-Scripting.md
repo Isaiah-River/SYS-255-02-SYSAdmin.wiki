@@ -45,6 +45,10 @@ After this I had some issues that I resolved by simply manually creating my `ser
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/544d11d8-8099-4a58-b965-ab0778ead96b)
 
+After this I modified my script to instead of just printing the servers, to ping each one. In order to do this I simply had to change the `Write-Host` line to `ping -n 1`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3727f922-78ca-4b25-9162-0f0371a7212c)
+
 
 ***
 
