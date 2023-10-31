@@ -10,8 +10,8 @@ This module involves solving problems 1-20 on the OverTheWire training challenge
 
 ### Part 01 - Problems 0-5
 ### Part 02 - Problems 6-10
-### Part 01 - Problems 11-15
-### Part 02 - Problems 16-20
+### Part 03 - Problems 11-15
+### Part 04 - Problems 16-20
 
 ***
 
