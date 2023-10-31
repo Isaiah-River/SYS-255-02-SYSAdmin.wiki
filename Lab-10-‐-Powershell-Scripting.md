@@ -20,6 +20,9 @@ I then got accustomed to the `alias` command. `alias` is used to view the PowerS
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ac23f0e3-6e18-4104-b95d-f7484ab9c225)
 
+After this we went to go make our own alias, however I wanted to be able to save mine so I had to create a PowerShell profile. I created a profile with the command `new-item -path $profile -type file -force`. After this I opened up the profile in notepad using the command `notepad $profile`. At this point I could insert my alias commands here and they would be saved. I then created my first alias by inserting a line with the command `Set-Alias -Name ifconfig -value ipconfig` and restarting PowerShell to refresh my profile. After this running the alias `ifconfig` would in return run the cmdlet `ipconfig`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7d8bbf32-73c1-443e-bfc8-2abc9b7f6fca)
 
 ***
 
