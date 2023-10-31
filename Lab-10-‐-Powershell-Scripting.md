@@ -26,7 +26,11 @@ After this we went to go make our own alias, however I wanted to be able to save
 
 After this I created another alias with the name `grep` and set its value to `findstr` by inserting the line `Set-Alias -Name grep -value findstr`. I then restarted PowerShell and ran the command `alias | grep Get-ChildItem`.
 
-![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/fe67c7f6-caaa-4eee-907e-557b17082167)
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7585e71c-0ca5-4a80-9ac8-0ba1b72669fe)
+
+### Part 02 - Creating my first PowerShell script
+
+After finishing some familiarization work, it was time get acquainted with scripting in PowerShell. I began by running the command `mkdir scripting ; cd scripting ; notepad servers.txt` to make a directory called `scripting`, open said directory, and then create and open a file called `servers.txt` in notepad. Within notepad I then filled the following websites each into a separate line: `champlain.edu`, `vermont.gov`, and `mcsp.one`.
 
 ***
 
