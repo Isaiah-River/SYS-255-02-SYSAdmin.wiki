@@ -30,7 +30,7 @@ After this I created another alias with the name `grep` and set its value to `fi
 
 ### Part 02 - Creating my first PowerShell script
 
-After finishing some familiarization work, it was time get acquainted with scripting in PowerShell. I began by running the command `mkdir scripting ; cd scripting ; notepad servers.txt` to make a directory called `scripting`, open said directory, and then create and open a file called `servers.txt` in notepad. Within notepad I then filled the following websites each into a separate line: `champlain.edu`, `vermont.gov`, and `mcsp.one`. I then used the command `$servers=Get-Content .\servers.txt` to create a variable called `$servers` and to pull the content of `.\servers.txt`. After this I used a for loop command to write the host of each `$server` in `$servers` with the command 
+After finishing some familiarization work, it was time get acquainted with scripting in PowerShell. I began by running the command `mkdir scripting ; cd scripting ; notepad servers.txt` to make a directory called `scripting`, open said directory, and then create and open a file called `servers.txt` in notepad. Within notepad I then filled the following websites each into a separate line: `champlain.edu`, `vermont.gov`, and `mcsp.one`. I then used the command `$servers=Get-Content .\servers.txt` to create a variable called `$servers` and to pull the content of `.\servers.txt`. After this I used a for loop command to write the host of each `$server` in `$servers` with the command:
 > `foreach($server in servers)`
 
 > `{`
@@ -39,6 +39,7 @@ After finishing some familiarization work, it was time get acquainted with scrip
 
 > `}`
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d6774ce3-fd9b-410b-9d7f-3281283178c5)
 
 
 
