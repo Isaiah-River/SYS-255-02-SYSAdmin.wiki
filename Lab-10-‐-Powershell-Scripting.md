@@ -6,7 +6,7 @@ This lab overall is similar to our Linux BASH scripting lab, but this time we wi
 * Create a Powershell command with a Loop
 * Create a Powershell command with two parameters
 * Familiarize myself with remote PowerShell
-* Learn how to work with Active Director through PowerShell
+* Work with Active Director through PowerShell
 * Learn how to, and enable remote PowerShell on wks02-isaiah 
 
 ***
