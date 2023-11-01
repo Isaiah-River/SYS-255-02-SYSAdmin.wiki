@@ -109,4 +109,5 @@ I then went back to my ad02-isaiah VM, and tried using `Enter-PSSession -Compute
 
 # Further Research
 
-### Object 1
+### Removing an OU that won't delete with PowerShell
+I ran into an issue when working with this lab, where I was unable to delete a PowerShell created OU as it said that I did not have the permissions to do so. In order to fix this I had to do some research which I found that using the command `Get-ADOrganizationalUnit -identity "OU=PowerShellCreatedUsers,DC=isaiah,DC=local" | SetADObject -ProtectedFromAccidentalDeletion:$False -PassThru | Remove-ADOrganizationalUnit -Confirm:$False` would allow me to bypass this issue.
