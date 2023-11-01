@@ -75,7 +75,11 @@ When I finished up with my remote PowerShell part of the lab, I went on to famil
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3a8055a3-45ed-4a28-b2fa-a7c1bf0fbff6)
 
+I then used the command to `Remove-AdUser "TestingAlice"` to remove this test account.
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a4c0e760-07c0-44d5-98e7-96136f547037)
+
+I then used the command `New-ADOrganizationalUnit -Name "PowerShellCreatedUsers" -Path "DC=isaiah,DC=local"; New-ADUser -Name "ADAlice -SamAccountName "ADAlice" -Path "OU=PowerShellCreatedUsers,DC=isaiah,DC=local"` to first create an OU with then name `PowerShellCreatedUsers` under the `isaiah.local` domain. I then string on a `New-ADUser` that creates a user with the name `ADAlice` with the same logon name, within the newly created OU `PowerShellCreatedUsers`, within the `isaiah.local` domain.
 *** 
 
 # Further Research
