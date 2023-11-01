@@ -71,7 +71,7 @@ I then exited my remote PowerShell, and used the command `Invoke-Command -Comput
 
 ### Part 05 - Working with Active Directory through PowerShell
 
-When I finished up with my remote PowerShell part of the lab, I went on to familiarize myself with working with PowerShell to accomplish tasks in my Active Directory. I began by doing some research onto how to simply create an AD user. I used the command `New-ADUser "TestingAlice` to create a user with the username `TestingAlice`. After this I used the command `Get-ADUser -Filter * -Properties samAccountName | select samAccountName` to view the created users.
+When I finished up with my remote PowerShell part of the lab, I went on to familiarize myself with working with PowerShell to accomplish tasks in my Active Directory. I began by doing some research onto how to simply create an AD user. I logged into ad02-isaiah and used the command `New-ADUser "TestingAlice` to create a user with the username `TestingAlice`. After this I used the command `Get-ADUser -Filter * -Properties samAccountName | select samAccountName` to view the created users.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3a8055a3-45ed-4a28-b2fa-a7c1bf0fbff6)
 
@@ -80,6 +80,12 @@ I then used the command to `Remove-AdUser "TestingAlice"` to remove this test ac
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a4c0e760-07c0-44d5-98e7-96136f547037)
 
 I then used the command `New-ADOrganizationalUnit -Name "PowerShellCreatedUsers" -Path "DC=isaiah,DC=local"; New-ADUser -Name "ADAlice -SamAccountName "ADAlice" -Path "OU=PowerShellCreatedUsers,DC=isaiah,DC=local"` to first create an OU with then name `PowerShellCreatedUsers` under the `isaiah.local` domain. I then string on a `New-ADUser` that creates a user with the name `ADAlice` with the same logon name, within the newly created OU `PowerShellCreatedUsers`, within the `isaiah.local` domain.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/eed8e13b-0f1e-4a59-b621-1b4d21457465)
+
+### Part 07 - Enabling remote PowerShell
+
+After finishing getting acquainted with configuring AD through PowerShell, I went on to learn how to enable remote PowerShell. I started by attempting to remote PowerShell into wks02-isaiah with the command ``
 *** 
 
 # Further Research
