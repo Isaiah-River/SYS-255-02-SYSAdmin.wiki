@@ -21,10 +21,18 @@ I exited out of my SSH connection, and reconnected with bandit1 and tried this p
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/40bba43c-a3c5-41e3-aa12-5cf041271a92)
 
 ### Problem 1-2
+When in bandit1 I checked the instructions which said the password was in the home directory. I went there using the command `cd ~` and used `ls` to view the files there. I found there was a file named - which made it so I couldn't directly open it with `cat -` as it would think it was a parameter. In order to go around this I used the command `cat <-` which worked just fine. I logged out and used this password to log into bandit2
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/cb6c51b5-b0d2-434f-bda6-8e2028d2141c)
 
 ### Problem 2-3
+After I got into bandit2, I had to open a file that had spaces in the name. In order to do this I used then command `cat "spaces in this filename"` I then used this password to log into bandit3.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/946021bb-9611-40a1-812e-6ed38a09f91a)
+
 ### Problem 3-4
+For this problem the password was in a hidden file within the directory `inhere` which I accessed with the command `cd inhere` and then used the command `ls -a` to view the hidden files within the directory.
+
 ### Problem 4-5
 
 ## Part 02 - Problems 6-10
