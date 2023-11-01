@@ -20,17 +20,17 @@ I then got accustomed to the `alias` command. `alias` is used to view the PowerS
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/ac23f0e3-6e18-4104-b95d-f7484ab9c225)
 
-After this we went to go make our own alias, however I wanted to be able to save mine so I had to create a PowerShell profile. I created a profile with the command `new-item -path $profile -type file -force`. After this I opened up the profile in notepad using the command `notepad $profile`. At this point I could insert my alias commands here and they would be saved. I then created my first alias by inserting a line with the command `Set-Alias -Name ifconfig -value ipconfig` and restarting PowerShell to refresh my profile. After this running the alias `ifconfig` would in return run the cmdlet `ipconfig`.
+We then went to go make our own alias, however I wanted to be able to save mine so I had to create a PowerShell profile. I created a profile with the command `new-item -path $profile -type file -force`. After this I opened up the profile in notepad using the command `notepad $profile`. At this point I could insert my alias commands here and they would be saved. I then created my first alias by inserting a line with the command `Set-Alias -Name ifconfig -value ipconfig` and restarting PowerShell to refresh my profile. After this running the alias `ifconfig` would in return run the cmdlet `ipconfig`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7d8bbf32-73c1-443e-bfc8-2abc9b7f6fca)
 
-After this I created another alias with the name `grep` and set its value to `findstr` by inserting the line `Set-Alias -Name grep -value findstr`. I then restarted PowerShell and ran the command `alias | grep Get-ChildItem`.
+Following this I created another alias with the name `grep` and set its value to `findstr` by inserting the line `Set-Alias -Name grep -value findstr`. I then restarted PowerShell and ran the command `alias | grep Get-ChildItem`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/7585e71c-0ca5-4a80-9ac8-0ba1b72669fe)
 
 ### Part 02 - Creating my first PowerShell script
 
-After finishing some familiarization work, it was time get acquainted with scripting in PowerShell. I began by running the command `mkdir scripting ; cd scripting ; notepad servers.txt` to make a directory called `scripting`, open said directory, and then create and open a file called `servers.txt` in notepad. Within notepad I then filled the following websites each into a separate line: `champlain.edu`, `vermont.gov`, and `mcsp.one`. I then used the command `$servers=Get-Content .\servers.txt` to create a variable called `$servers` and to pull the content of `.\servers.txt`. After this I used a for loop command to write the host of each `$server` in `$servers` with the command:
+When I finished some familiarization work, it was time get acquainted with scripting in PowerShell. I began by running the command `mkdir scripting ; cd scripting ; notepad servers.txt` to make a directory called `scripting`, open said directory, and then create and open a file called `servers.txt` in notepad. Within notepad I then filled the following websites each into a separate line: `champlain.edu`, `vermont.gov`, and `mcsp.one`. I then used the command `$servers=Get-Content .\servers.txt` to create a variable called `$servers` and to pull the content of `.\servers.txt`. I then used a for loop command to write the host of each `$server` in `$servers` with the command:
 > `foreach($server in servers)`
 
 > `{`
@@ -41,23 +41,30 @@ After finishing some familiarization work, it was time get acquainted with scrip
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/d6774ce3-fd9b-410b-9d7f-3281283178c5)
 
-After this I had some issues that I resolved by simply manually creating my `servers.ps1` script. To do this I used the command `notepad servers.ps1`, and filled it with the content from above. After that I had to allow scripts to run using the command `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` and selecting yes. after this I could run my script by using the command `.\servers.ps1`.
+After this I had some issues that I resolved by simply manually creating my `servers.ps1` script. To do this I used the command `notepad servers.ps1`, and filled it with the content from above. After that I had to allow scripts to run using the command `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` and selecting yes. I was then able to run my script by using the command `.\servers.ps1`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/544d11d8-8099-4a58-b965-ab0778ead96b)
 
-After this I modified my script to instead of just printing the servers, to ping each one. In order to do this I simply had to change the `Write-Host` line to `ping -n 1`.
+Taking my script, I modified it to instead of just printing each line from `servers.txt`, to instead ping each one. In order to do this I simply had to change the `Write-Host` line to `ping -n 1`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3727f922-78ca-4b25-9162-0f0371a7212c)
 
 ### Part 03 - Parameters
 
-After configuring and running my loop script, I moved onto working with parameters. I started by essentially building a template parameter script as seen below.
+When I finished configuring and running my loop script, I moved onto working with parameters. I started by essentially building a template parameter script as seen below.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/1aefeab2-5ca7-4c96-8207-60aebb36b220)
 
-After this I adapted the script to loop through my `servers.txt` conducting a `Resolve-DnsName`. I did this using the `-Name` and `-Type` parameters, which I defined as `$servers` and `$type`.
+I then I adapted the script to loop through my `servers.txt` conducting a `Resolve-DnsName`. I did this using the `-Name` and `-Type` parameters, which I defined as `$servers` and `$type`.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/84e4bccc-ec8e-425c-be4c-829adcb29962)
+
+### Remote PowerShell
+
+Taking a brief break from scripting, I went on to get use Remote PowerShell. I began by logging in to ad02-Isaiah, and running the command `Get-ADComputer -Filter * | Select-Object Name` to pull the hostnames of the computers on the active directory. I used the command `Enter-PSSession -ComputerName fs02-Isaiah` to remote PowerShell into my file server VM, where I then ran the command `ipconfig`, screenshotting this for a deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/476ae584-021e-4c28-b592-52270d74c2ab)
+
 
 ***
 
