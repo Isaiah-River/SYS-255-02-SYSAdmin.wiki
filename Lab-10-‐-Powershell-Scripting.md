@@ -65,8 +65,12 @@ Taking a brief break from scripting, I went on to get use Remote PowerShell. I b
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/476ae584-021e-4c28-b592-52270d74c2ab)
 
+I then exited my remote PowerShell, and used the command `Invoke-Command -ComputerName fs01-Isaiah -ScriptBlock { ipconfig }` to simply execute one command from fs01-Isaiah, rather than starting a PowerShell session.
 
-***
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f58883b3-8987-4189-a36a-1fd23386716c)
+
+
+*** 
 
 # Further Research
 
