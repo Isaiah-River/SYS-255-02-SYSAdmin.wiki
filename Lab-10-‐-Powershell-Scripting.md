@@ -85,7 +85,18 @@ I then used the command `New-ADOrganizationalUnit -Name "PowerShellCreatedUsers"
 
 ### Part 07 - Enabling remote PowerShell
 
-After finishing getting acquainted with configuring AD through PowerShell, I went on to learn how to enable remote PowerShell. I started by attempting to remote PowerShell into wks02-isaiah with the command ``
+When finishing getting acquainted with configuring AD through PowerShell, I went on to learn how to enable remote PowerShell. I started by attempting to remote PowerShell into wks02-isaiah with the command `Enter-PSSession -ComputerName wks02-isaiah`, which would go onto fail.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/a741816f-fd53-460e-a710-96403b22cebb)
+
+After this I went on to do some research on how to enable remote PowerShell on wks02-isaiah. I started by running an elevated PowerShell on wks02-isaiah. Here I ran the command `Enable-PSRemoting` to enable remote Powershell.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8e35c832-9212-40ab-b104-81f9212e7aae)
+
+I then went back to my ad02-isaiah VM, and tried using `Enter-PSSession -ComputerName wks02-isaiah` once more, this time with success.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f2449beb-468a-4985-8612-6760eb4b1b06)
+
 *** 
 
 # Further Research
