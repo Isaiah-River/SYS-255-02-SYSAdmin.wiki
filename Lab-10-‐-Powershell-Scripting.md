@@ -69,6 +69,12 @@ I then exited my remote PowerShell, and used the command `Invoke-Command -Comput
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f58883b3-8987-4189-a36a-1fd23386716c)
 
+### Part 05 - Working with Active Directory through PowerShell
+
+When I finished up with my remote PowerShell part of the lab, I went on to familiarize myself with working with PowerShell to accomplish tasks in my Active Directory. I began by doing some research onto how to simply create an AD user. I used the command `New-ADUser "TestingAlice` to create a user with the username `TestingAlice`. After this I used the command `Get-ADUser -Filter * -Properties samAccountName | select samAccountName` to view the created users.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3a8055a3-45ed-4a28-b2fa-a7c1bf0fbff6)
+
 
 *** 
 
