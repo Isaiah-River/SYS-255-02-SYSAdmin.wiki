@@ -97,6 +97,8 @@ I then went back to my ad02-isaiah VM, and tried using `Enter-PSSession -Compute
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/f2449beb-468a-4985-8612-6760eb4b1b06)
 
+### Part 08 - OPTIONAL - Fixing Restrictive UAC on a workstation
+
 *** 
 
 # Further Research
