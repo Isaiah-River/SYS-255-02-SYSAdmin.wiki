@@ -59,7 +59,7 @@ I then I adapted the script to loop through my `servers.txt` conducting a `Resol
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/84e4bccc-ec8e-425c-be4c-829adcb29962)
 
-### Remote PowerShell
+### Part 04 - Remote PowerShell
 
 Taking a brief break from scripting, I went on to get use Remote PowerShell. I began by logging in to ad02-Isaiah, and running the command `Get-ADComputer -Filter * | Select-Object Name` to pull the hostnames of the computers on the active directory. I used the command `Enter-PSSession -ComputerName fs02-Isaiah` to remote PowerShell into my file server VM, where I then ran the command `ipconfig`, screenshotting this for a deliverable.
 
