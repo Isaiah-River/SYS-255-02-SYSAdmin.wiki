@@ -52,7 +52,7 @@ Password: `lrIWWI6bB37kxfiCQZqUdOIYfr6eEeqR`
 
 ## Part 02 - Problems 6-10
 ### Problem 5-6
-I began this part by opening up the inhere folder, and using `ls` to view the content to find that there is 17 files that could potentially contain the password. To find the right one 
+I began this part by opening up the inhere folder, and using `ls` to view the content to find that there is 17 directories each with files that could potentially contain the password. To find the right one I had to find a way of searching for the parameters of the file: human-readable, 1033 bytes in size, and not executable.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3725d09f-6691-40e1-b4d0-49c08981ab44)
 
@@ -60,7 +60,15 @@ In order to search for the correct file, I used the command `man find` to look t
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/526c140a-bca2-4fa6-9267-6565d566f232)
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8ba2ace7-32cd-42dd-a5f0-c6f99f27a538)
 
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/023599ea-be9c-40d7-9955-95b8e134e979)
+
+Using this I put together the command `find -type f -size 1033c ! -executable`. After running this I was given the results `./maybehere07/.file2`, leading me to the password for the next level.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/c6701947-6592-4274-ba7c-0938693a7b4f)
+
+Password: `P4L4vucdmLnm8I7Vl7jG1ApGSfjYKqJU`
 
 ### Problem 6-7
 ### Problem 7-8
