@@ -15,6 +15,7 @@ I began by using the command `ssh -p 2220 bandit0@bandit.labs.overthewire.org` t
 When signed into bandit0 I used the command `ls` to find a file named readme, which I used the command `cat readme` to find a string of text, which I presumed to be the password for bandit1.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/21754965-a138-4554-badb-97bbf5e20c6b)
+Password: `NH2SXQwcBdpmTEzi3bvBHMM9H66vVXjL`
 
 I exited out of my SSH connection, and reconnected with bandit1 and tried this password, which seemed to have worked
 
