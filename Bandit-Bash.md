@@ -15,6 +15,7 @@ I began by using the command `ssh -p 2220 bandit0@bandit.labs.overthewire.org` t
 When signed into bandit0 I used the command `ls` to find a file named readme, which I used the command `cat readme` to find a string of text, which I presumed to be the password for bandit1.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/21754965-a138-4554-badb-97bbf5e20c6b)
+
 Password: `NH2SXQwcBdpmTEzi3bvBHMM9H66vVXjL`
 
 I exited out of my SSH connection, and reconnected with bandit1 and tried this password, which seemed to have worked
@@ -26,15 +27,28 @@ When in bandit1 I checked the instructions which said the password was in the ho
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/cb6c51b5-b0d2-434f-bda6-8e2028d2141c)
 
+Password: `rRGizSaX8Mk1RTb1CNQoXTcYZWU6lgzi`
+
 ### Problem 2-3
 After I got into bandit2, I had to open a file that had spaces in the name. In order to do this I used then command `cat "spaces in this filename"` I then used this password to log into bandit3.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/946021bb-9611-40a1-812e-6ed38a09f91a)
 
+Password: `aBZ0W5EmUfAf7kHTQeOwd8bauFJ2lAiG`
+
 ### Problem 3-4
-For this problem the password was in a hidden file within the directory `inhere` which I accessed with the command `cd inhere` and then used the command `ls -a` to view the hidden files within the directory.
+For this problem the password was in a hidden file within the directory `inhere` which I accessed with the command `cd inhere` and then used the command `ls -a` to view the hidden files within the directory. After this I used the command `cat .hidden` to open the hidden file that contains the password.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/355fa74f-69aa-4536-8251-40632c1932b3)
+
+Password: `2EW7BBsr6aMMoJ2HjW067dm8EgX26xNe`
 
 ### Problem 4-5
+This problem involved opening the `inhere` directory, and going through some files to find the only one with readable information. I could have gone through all nine files until I came across the one that I could read, but instead I ran the command `for x in {0..9}; do file ./-file0$x; done` to run the file command that gives me information about each of these files. After finding out that all of them except for file seven contain data, I then used the command `cat <-file07` to open file07 and get the password.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3dafb075-5c8e-47db-a49d-4cd6aee71e58)
+
+Password: `lrIWWI6bB37kxfiCQZqUdOIYfr6eEeqR`
 
 ## Part 02 - Problems 6-10
 ### Problem 5-6
