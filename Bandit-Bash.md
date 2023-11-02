@@ -120,7 +120,7 @@ I also found that using a `^` sign will allow me to grep for an equal sign where
 
 ![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/09f04104-cc41-41cc-9454-c98af706645c)
 
-Password: G7w8LIi6J3kTb8A7j9LgrywtEUlyyp6s
+Password: `G7w8LIi6J3kTb8A7j9LgrywtEUlyyp6s`
 
 ## Part 03 - Problems 11-15
 ### Problem 11
