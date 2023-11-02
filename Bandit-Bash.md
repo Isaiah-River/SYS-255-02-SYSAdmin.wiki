@@ -104,6 +104,24 @@ Password: `EN632PlfYiZbn3PhVK3XOGSlNInNE00t`
 
 ### Problem 9-10
 
+This time the password was stored alongside numerous equal signs. When I tried to search for this with the command `cat data.txt | grep =` it interpreted the equal sign as a expression instead of a string.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/874e0669-d560-4339-b826-3651a1fc196e)
+
+I then used `cat data.txt` to see what exactly the file looked like, which appears to be an amalgamation of both strings and data.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/eb12dc8f-bb88-4337-99ae-49c8633bbe0d)
+
+When looking into this and the overthewire hints, I found that using the `strings` command allows me to print only the printable characters within a file.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/cdae7e1a-83b4-4e03-9363-c46862dc8e79)
+
+I also found that using a `^` sign will allow me to grep for an equal sign where it will not be taken as an expression. Combining this knowledge I ended up with the command `cat data.txt | strings | grep ^=`, which when used resulted in a couple lines, and only one that seemed like the password I was looking for.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/09f04104-cc41-41cc-9454-c98af706645c)
+
+Password: G7w8LIi6J3kTb8A7j9LgrywtEUlyyp6s
+
 ## Part 03 - Problems 11-15
 ### Problem 11
 ### Problem 12
