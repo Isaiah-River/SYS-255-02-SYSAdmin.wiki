@@ -52,6 +52,16 @@ Password: `lrIWWI6bB37kxfiCQZqUdOIYfr6eEeqR`
 
 ## Part 02 - Problems 6-10
 ### Problem 5-6
+I began this part by opening up the inhere folder, and using `ls` to view the content to find that there is 17 files that could potentially contain the password. To find the right one 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3725d09f-6691-40e1-b4d0-49c08981ab44)
+
+In order to search for the correct file, I used the command `man find` to look through the manual to view the parameters for find. After some scrolling and googling I came across the `-size`, `-type`, and `-executable` options.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/526c140a-bca2-4fa6-9267-6565d566f232)
+
+
+
 ### Problem 6-7
 ### Problem 7-8
 ### Problem 8-9
