@@ -123,18 +123,39 @@ I also found that using a `^` sign will allow me to grep for an equal sign where
 Password: `G7w8LIi6J3kTb8A7j9LgrywtEUlyyp6s`
 
 ## Part 03 - Problems 11-15
-### Problem 11
-### Problem 12
-### Problem 13
-### Problem 14
-### Problem 15
+### Problem 10-11
+The password for this problem is stored in `data.txt` but it is encoded in base64. In order to resolve this I looked into the manual for base64 with the command `man base64`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/e8bfec26-b883-483d-b4f2-0fd25fb29d16)
+
+Using the parameter `-d` I was able to decode `data.txt`. My final command was `cat data.txt | base64 -d`
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/04cb5c55-55bf-43e9-82b0-754baa3ee4d1)
+
+Password: `6zPeziLdR2RKNdNYFNb6nVCKzphlXHBM`
+
+### Problem 11-12
+
+This problem involves a Rot13 Caesar cipher where each value within the data.txt has been rotated by 13 letters. For example "A" would become "N", "B" would become "O", etc. In order to resolve this I referred to the manual page for translate command with `man tr`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/2411ba73-ac08-445f-bb93-695fa5cc0575)
+
+I first had to use `cat` to read `data.txt`, and then I piped on `tr '[A-Za-z]' '[N-ZA-Mn-za-m]'` to translate the letters 13 spaces up. My final command was `cat data.txt | tr '[A-Za-z]' '[N-ZA-Mn-za-m]'`
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/3829e5b1-7526-4258-883f-ed4edba9de9b)
+
+Password: `JVNBBFSmZwKKOP0XbFXOoW8chDz5yVRv`
+
+### Problem 12-13
+### Problem 13-14
+### Problem 14-15
 
 ## Part 04 - Problems 16-20
-### Problem 16
-### Problem 17
-### Problem 18
-### Problem 19
-### Problem 20
+### Problem 15-16
+### Problem 16-17
+### Problem 17-18
+### Problem 18-19
+### Problem 19-20
 
 ***
 
