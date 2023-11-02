@@ -71,6 +71,17 @@ Using this I put together the command `find -type f -size 1033c ! -executable`. 
 Password: `P4L4vucdmLnm8I7Vl7jG1ApGSfjYKqJU`
 
 ### Problem 6-7
+
+In order to find the password here, I had to find a file that was owned by user bandit7, owned by group bandit6, and 33 bytes in size. To do this I used the `find` command with the `-user` and the `group` parameters. I needed to also start from the root folder by using the location of `/`. The command came out to `find / -user bandit7 -group bandit6 -size 33c`. This spat out a whole long list of error messages.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/64f2c9ab-ad4f-4907-ad0b-04663a80f91a)
+
+In order to filter through these results more efficiently I tagged on the `2>/dev/null` expression on the end to filter out standard error messages. With this final bit my command was `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null`, which when ran showed me the file `bandit7.password`.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/11eaca14-ad14-41cd-a4b1-58affbd5ce4f)
+
+Password: `z7WtoNQU2XfjmMtWA8u5rN4vzqu4v99S`
+
 ### Problem 7-8
 ### Problem 8-9
 ### Problem 9-10
