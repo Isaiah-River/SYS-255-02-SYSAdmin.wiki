@@ -83,7 +83,25 @@ In order to filter through these results more efficiently I tagged on the `2>/de
 Password: `z7WtoNQU2XfjmMtWA8u5rN4vzqu4v99S`
 
 ### Problem 7-8
+
+The password for this problem was hidden in a file named data.txt next to the word "millionth". Using the command `cat data.txt | grep millionth` solved this problem quickly.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/85544cad-8b41-43bc-9c4f-f8b8454facfe)
+
+Password: `TESKZC0XvTetK0S9xNwm25STk5iWrBvP`
+
 ### Problem 8-9
+
+For this problem I had to go through data.txt to find the only unique line. In order to do this I looked into the `sort` command, which allows me to sort through a file. Using the `uniq` with the `-u` option lets me filter for only the unique lines.
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/e72c1d88-e264-481b-8d2f-1fe8f8e2bad2)
+
+I then put together the command `sort data.txt | uniq -u` to find the only unique line in the file. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02/assets/122812369/8dbc488b-59fe-4e1a-9aac-f00b7e1338c3)
+
+Password: `EN632PlfYiZbn3PhVK3XOGSlNInNE00t`
+
 ### Problem 9-10
 
 ## Part 03 - Problems 11-15
