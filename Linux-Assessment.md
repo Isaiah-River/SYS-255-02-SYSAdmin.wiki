@@ -35,6 +35,12 @@ I then went to disable the ability SSH into root. I used the command sudo vi `/e
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/7c95f1b0-9f93-4fd7-bb70-057a32b65292)
 
 # Part 02 - Installing Apache
+
+After configuring my web01-isaiah VM I had to install apache. I started by installing the httpd packet using the command `sudo yum install httpd`
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8eff7996-1cf4-411c-a6a1-28188bac0a80)
+
+
 ***
 
 # Further Research
