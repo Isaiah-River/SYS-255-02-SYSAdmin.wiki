@@ -44,8 +44,14 @@ After this I joined the domain with the command `realm join --user=isaiah.river-
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/d139a481-69bf-490c-ad1c-0cf9d6a2b2b3)
 
+# Part 0X - Installing Wordpress
 
-# Part 0X - Installing Apache
+
+
+
+
+
+# Part 0X - Installing XXX
 
 After configuring my web01-isaiah VM I had to install apache. I started by installing the httpd packet using the command `sudo yum install httpd`
 
