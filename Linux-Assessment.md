@@ -34,7 +34,7 @@ I then went to disable the ability SSH into root. I used the command sudo vi `/e
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/7c95f1b0-9f93-4fd7-bb70-057a32b65292)
 
-# Part 02 - I
+# Part 02 - Installing Apache
 ***
 
 # Further Research
