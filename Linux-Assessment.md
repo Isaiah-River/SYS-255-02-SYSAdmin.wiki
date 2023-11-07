@@ -22,7 +22,7 @@ After configuring these, I created a new administrator user using the command us
 
 After this I logged into the adm02-isaiah VM, launched DNS manager, and created A and PTR records for web-01-isaiah.
 
-![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/30a34b9b-4c5c-436b-9753-bbf9de63f454)
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/4618efc0-f2b1-4dfa-8bbb-11f41437432f)
 
 I then restarted my VM and confirmed that I had connectivity to the server. 
 
