@@ -34,7 +34,18 @@ I then went to disable the ability SSH into root. I used the command sudo vi `/e
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/7c95f1b0-9f93-4fd7-bb70-057a32b65292)
 
-# Part 02 - Installing Apache
+# Part 02 - Joining the domain
+
+To start I installed the some several packages with the command `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/bf0f92b0-6686-43f7-b867-812ce26e1856)
+
+After this I joined the domain with the command `realm join --user=isaiah.river-adm@isaiah.local isaiah.local`, and then used the command `realm list` to show the realms that my computer is currently connected to.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/d139a481-69bf-490c-ad1c-0cf9d6a2b2b3)
+
+
+# Part 0X - Installing Apache
 
 After configuring my web01-isaiah VM I had to install apache. I started by installing the httpd packet using the command `sudo yum install httpd`
 
