@@ -40,6 +40,9 @@ After configuring my web01-isaiah VM I had to install apache. I started by insta
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8eff7996-1cf4-411c-a6a1-28188bac0a80)
 
+After this I had to open up the ports 80/tcp and 443/tcp in my firewall. To do this I used the commands `firewall-cmd --zone=public --add-port=80/tcp --permanent` & `firewall-cmd --zone=public --add-port=443/tcp --permanent`
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/a771c61e-71b4-4f55-a801-069eb5ab5357)
 
 ***
 
