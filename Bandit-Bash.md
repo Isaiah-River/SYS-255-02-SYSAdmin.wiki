@@ -180,19 +180,48 @@ Which gave me another gzip conversion.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/7a4bc985-3339-4a3b-8fa2-ccb8ce1a61c2)
 
-With this conversion I finally reached the end of the rabbit hole, with the password being `wbWdlBxEir4CaE8LaPhauuOo6pwRmrDw`.
+With this conversion I finally reached the end of the rabbit hole, giving me the password.
+
+Password: `wbWdlBxEir4CaE8LaPhauuOo6pwRmrDw`
 
 ### Problem 13-14
 
-For this level, the password was stored on a `/etc/bandit_pass/bandit1`4 which can only be read by user bandit14. When I got into bandit13, I used `ls` to see that there was a file called `sshkey.private`, which I presumed to be the private SSH key that the overthewire website was referring to. After looking into the problem I found that using the parameter `-i` allows me to use an identity file to log into the server. With this I used the command `ssh -i sshkey.private bandit14@localhost` to use `sshkey.private` to log in locally on this remote computer.
+For this level, the password was stored on a `/etc/bandit_pass/bandit1`4 which can only be read by user bandit14. When I got into bandit13, I used `ls` to see that there was a file called `sshkey.private`, which I presumed to be the private SSH key that the overthewire website was referring to. After looking into the problem I found that using the parameter `-i` allows me to use an identity file to log into the server. With this I used the command `ssh -i sshkey.private bandit14@localhost` to use `sshkey.private` to log in locally on this remote computer. This threw me an error saying that remote connecting on port 22 was not intended. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/357c4b13-9948-47c9-a311-78a6ed940b63)
+
+In order to get around this I moved the sshkey.private to my laptop using the command `scp -P 2220 bandit13@bandit.labs.overthewire.org:sshkey.private . ` The command scp is used to SSH and transfer data over the network. In my case I remote connect, and transfer the file over to my laptop.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/c3bc54e3-96d2-4109-a61f-83133f6b1705)
+
+I then was able to use the command `ssh -i sshkey.private -p 2220 bandit14@bandit.labs.overthewire.org` to remote connect to bandit14. I then used the command `cat /etc/bandit_pass/bandit14` to get bandit14's password.
+
+Password: `fGrHPx402xGC7U7rXKDaxiWFTOiF0ENq`
 
 ### Problem 14-15
 
+The password for this level can be found by submitting the password of the current level to port 30000 on localhost. I ran the command `nc localhost 30000` to connnect to port 30000 on localhost, where I then put in the bandit14's password, fGrHPx402xGC7U7rXKDaxiWFTOiF0ENq, which gave me the password for bandit15. 
+
+Password: `jN2kgmIXJ6fShzhT2avhotn4Zcka6tnt`
+
 ## Part 04 - Problems 16-20
+
 ### Problem 15-16
+
+For this problem, the password for the next level can be retrieved by submitting the password of the current level to port 30001 on localhost using SSL encryption. I started by looking into the commands I might need for the next level, where I came across the openssl command. After looking into the syntax I ran the command `openssl s_client -connect localhost:30001` to connect to the port 30001. This spat out a whole bunch of information and hex dumps, and then came to an area that looks like it takes input. I submitted the password for bandit15 here which gave me the answer for the next password.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/50d826e7-ecf9-4476-a1a5-df4b1a7a097a)
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/382d4766-7f7a-4800-9b5a-2b8486bac7f8)
+
+Password: `JQttfApK4SeyHwDlI9SXGR50qclOAil1`
+
 ### Problem 16-17
+
 ### Problem 17-18
+
 ### Problem 18-19
+
 ### Problem 19-20
 
 ***
