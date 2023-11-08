@@ -147,6 +147,24 @@ I first had to use `cat` to read `data.txt`, and then I piped on `tr '[A-Za-z]' 
 Password: `JVNBBFSmZwKKOP0XbFXOoW8chDz5yVRv`
 
 ### Problem 12-13
+
+For this problem the answer was hidden within data.txt, which is a hexdump of a file that has been repeatedly compressed. In order to resolve this I had to create a temporary folder with the command `mkdir /tmp/isaiah -p`. After this I had to copy data.txt to this folder by using the command `cp data.txt /tmp/isaiah`. I then navigated to my new folder with `cd /tmp/isaiah` and used the command `xxd -r data.txt > firstconversion` to convert and save data.txt as a file named firstconversion. I then used the command `file firstconversion` to view the file information about the newly converted file.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/ce0a4eea-9b0e-4c8c-a9b5-cf13e82b03ec)
+
+After this I had to unzip the compressed file. I started by creating a file with the .gz extension with `mv firstconversion secondconversion.gz`. After this I used the command `gunzip secondconversion.gz` to unzip the file.  
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/a489bfb3-b7a3-4299-9303-8763069321bb)
+
+Seeing that this time it was compressed with bzip2, I used the command `mv secondconversion thirdconversion.bz2`, and then used the command `bzip2 -d thirdconversion.bz2` to uncompress it once more. Once again I ran `file thirdconversion` to view the type of data, which was another gzip file. I repeated the last steps for the gzip conversion on the thirdconversion file.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/4d020492-6e13-4969-a43c-bc39ffdd2b9a)
+
+After this there was a tar compression. Once again I used the command `mv fourthconversion fifthconversion.tar` and after this used the command `tar -xf fifthconversion.tar` This spat out data5.bin.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/e0f5fa6c-94e3-47ef-b3bf-02b686d7492f)
+
+
 ### Problem 13-14
 ### Problem 14-15
 
