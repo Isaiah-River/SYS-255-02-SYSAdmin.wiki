@@ -162,8 +162,25 @@ Seeing that this time it was compressed with bzip2, I used the command `mv secon
 
 After this there was a tar compression. Once again I used the command `mv fourthconversion fifthconversion.tar` and after this used the command `tar -xf fifthconversion.tar` This spat out data5.bin.
 
-![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/e0f5fa6c-94e3-47ef-b3bf-02b686d7492f)
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/bcd18561-179c-41d1-b894-0d0e210d61ce)
 
+Once again this was another tar compression, so I used `mv data5.bin data5.tar` to save it as a tar file, and used `tar -xf data5.tar` which gave me data6.bin.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/039c4785-e283-4c85-b60c-d7d1d37e4c01)
+
+Once again there was another bzip conversion, so I repeated my steps above.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/1e9d2450-e362-46ed-a44c-650823a39218)
+
+This gave me yet another tar conversion to do.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8c92bc39-dc8c-4123-96db-4798d051b231)
+
+Which gave me another gzip conversion.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/7a4bc985-3339-4a3b-8fa2-ccb8ce1a61c2)
+
+With this conversion I finally reached the end of the rabbit hole, with the password being `wbWdlBxEir4CaE8LaPhauuOo6pwRmrDw`.
 
 ### Problem 13-14
 ### Problem 14-15
