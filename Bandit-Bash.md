@@ -222,11 +222,12 @@ The credentials for the next level can be retrieved by submitting the password o
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/b8787c0f-e848-4cbf-8d18-06e19d52932f)
 
-With port 31518 running echo, it seems like 31790 was gonna be my winner. Using the command `openssl s_client -connect localhost:31790` to connect to this port (similarly to last problem,) I was able to submit my password for bandit16, which gave me a private ssh key that I could use to connect to bandit17.
+With port 31518 running echo, it seems like 31790 was gonna be my winner. Using the command `openssl s_client -connect localhost:31790` to connect to this port (similarly to last problem,) I was able to submit my password for bandit16, which gave me a private ssh key that I could use to connect to bandit17. After this I had to make a key file. I started by using `mkdir -p /tmp/isaiahbandit17` to create another temporary directory. After this I navigated there using `cd /tmp/isaiahbandit17`, and created a file using `touch bandit17.key`. I then used `vi bandit17.key` to open it with vi editor, and pasted the RSA private key in there. I then changed the permissions using `chmod 600`. I then
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/2b01cb1a-cf3d-4272-a5dc-94130803eb93)
 
 RSA Private Key: 
+
 `MIIEogIBAAKCAQEAvmOkuifmMg6HL2YPIOjon6iWfbp7c3jx34YkYWqUH57SUdyJ
 imZzeyGC0gtZPGujUSxiJSWI/oTqexh+cAMTSMlOJf7+BrJObArnxd9Y7YT2bRPQ
 Ja6Lzb558YW3FZl87ORiO+rW4LCDCNd2lUvLE/GL2GWyuKN0K5iCd5TbtJzEkQTu
