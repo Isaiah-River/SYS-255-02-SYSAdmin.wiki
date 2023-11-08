@@ -183,6 +183,9 @@ Which gave me another gzip conversion.
 With this conversion I finally reached the end of the rabbit hole, with the password being `wbWdlBxEir4CaE8LaPhauuOo6pwRmrDw`.
 
 ### Problem 13-14
+
+For this level, the password was stored on a `/etc/bandit_pass/bandit1`4 which can only be read by user bandit14. When I got into bandit13, I used `ls` to see that there was a file called `sshkey.private`, which I presumed to be the private SSH key that the overthewire website was referring to. After looking into the problem I found that using the parameter `-i` allows me to use an identity file to log into the server. With this I used the command `ssh -i sshkey.private bandit14@localhost` to use `sshkey.private` to log in locally on this remote computer.
+
 ### Problem 14-15
 
 ## Part 04 - Problems 16-20
