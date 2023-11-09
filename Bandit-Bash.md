@@ -222,13 +222,17 @@ The credentials for the next level can be retrieved by submitting the password o
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/b8787c0f-e848-4cbf-8d18-06e19d52932f)
 
-With port 31518 running echo, it seems like 31790 was gonna be my winner. Using the command `openssl s_client -connect localhost:31790` to connect to this port (similarly to last problem,) I was able to submit my password for bandit16, which gave me a private ssh key that I could use to connect to bandit17. After this I had to make a key file. I started by using `mkdir -p /tmp/isaiahbandit17` to create another temporary directory. After this I navigated there using `cd /tmp/isaiahbandit17`, and created a file using `touch bandit17.key`. I then used `vi bandit17.key` to open it with vi editor, and pasted the RSA private key in there. I then changed the permissions using `chmod 600`. I then
+With port 31518 running echo, it seems like 31790 was gonna be my winner. Using the command `openssl s_client -connect localhost:31790` to connect to this port (similarly to last problem,) I was able to submit my password for bandit16, which gave me a private ssh key that I could use to connect to bandit17. After this I had to make a key file out of the RSA private key by copying the RSA key into a file called private.key, which I opened in Vi and pasted the RSA key in. After this I used `chown 400 private.key` and then used the command `ssh -i private.key -p 2220 bandit17@localhost`. After getting in I used the command cat /etc/bandit_pass/bandit17 to get the password for bandit17.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/2b01cb1a-cf3d-4272-a5dc-94130803eb93)
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/c262cad7-9df8-4658-8997-6911c33a192e)
+
+Password: `VwOSWtCA7lRKkTfbr2IDh6awj9RNZM5e`
 
 RSA Private Key: 
 
-`MIIEogIBAAKCAQEAvmOkuifmMg6HL2YPIOjon6iWfbp7c3jx34YkYWqUH57SUdyJ
+`-----BEGIN RSA PRIVATE KEY-----
+MIIEogIBAAKCAQEAvmOkuifmMg6HL2YPIOjon6iWfbp7c3jx34YkYWqUH57SUdyJ
 imZzeyGC0gtZPGujUSxiJSWI/oTqexh+cAMTSMlOJf7+BrJObArnxd9Y7YT2bRPQ
 Ja6Lzb558YW3FZl87ORiO+rW4LCDCNd2lUvLE/GL2GWyuKN0K5iCd5TbtJzEkQTu
 DSt2mcNn4rhAL+JFr56o4T6z8WWAW18BR6yGrMq7Q/kALHYW3OekePQAzL0VUYbW
@@ -252,7 +256,8 @@ blh9elyZ9FsGxsgtRBXRsqXuz7wtsQAgLHxbdLq/ZJQ7YfzOKU4ZxEnabvXnvWkU
 YOdjHdSOoKvDQNWu6ucyLRAWFuISeXw9a/9p7ftpxm0TSgyvmfLF2MIAEwyzRqaM
 77pBAoGAMmjmIJdjp+Ez8duyn3ieo36yrttF5NSsJLAbxFpdlc1gvtGCWW+9Cq0b
 dxviW8+TFVEBl1O4f7HVm6EpTscdDxU+bCXWkfjuRb7Dy9GOtt9JPsX8MBTakzh3
-vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY=`
+vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY=
+-----END RSA PRIVATE KEY-----`
 
 ### Problem 17-18
 
