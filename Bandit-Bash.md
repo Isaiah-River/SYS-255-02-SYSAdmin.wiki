@@ -290,7 +290,15 @@ Password: `awhqfNnAbc1naukrpqDYcF95h7HoMTrC`
 
 ### Problem 19-20
 
+For this problem, the password is hidden in the typical `/etc/bandit_pass/bandit20` location, but once again I cannot access it as bandit19. There is a file within the home directory called bandit20-do, and when checking permissions with `ls -la` shows that the file is owned by the user bandit20, and the group bandit19. Running the file tells me that it essentially runs a command as another user, running the command `./bandit20-do id` shows that it is running as the effective user id of bandit20. I then use the command `./bandit20-do cat /etc/bandit_pass/bandit20` which spits out my password for bandit20.
 
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/c3a5acb1-f64d-4168-be99-b273a6c94b89)
+
+Password: `VxCazJaVykI6W36BkBU0mJTCM8rR95XT`
+
+After successfully logging into bandit 20, I had completed my assigned problems.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/40839d9b-583d-4bf5-b411-0acd6817d88c)
 
 ***
 
