@@ -258,13 +258,39 @@ YOdjHdSOoKvDQNWu6ucyLRAWFuISeXw9a/9p7ftpxm0TSgyvmfLF2MIAEwyzRqaM
 77pBAoGAMmjmIJdjp+Ez8duyn3ieo36yrttF5NSsJLAbxFpdlc1gvtGCWW+9Cq0b
 dxviW8+TFVEBl1O4f7HVm6EpTscdDxU+bCXWkfjuRb7Dy9GOtt9JPsX8MBTakzh3
 vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY=
+
 -----END RSA PRIVATE KEY-----`
 
 ### Problem 17-18
 
+For this problem there are 2 files in the homedirectory: passwords.old and passwords.new. The password for the next level is in passwords.new and is the only line that has been changed between passwords.old and passwords.new. The command diff suggested in the hints is the solution to this problem as it is used to find this exactly. Using the command `diff passwords.old passwords.new` spits out the results:
+
+`42c42`
+`< p6ggwdNHncnmCNxuAt0KtKVq185ZU7AW`
+`---`
+`> hga5tuuCLF6fFzUpnagiMN8ssu9LFrdg`
+
+This shows that the the line with `p6ggwdNHncnmCNxuAt0KtKVq185ZU7AW` in passwords.old has been replaced with `hga5tuuCLF6fFzUpnagiMN8ssu9LFrdg` in passwords.new.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/1108bc9f-d8ca-42b0-96ba-162257b8ceaa)
+
+Password: `hga5tuuCLF6fFzUpnagiMN8ssu9LFrdg`
+
 ### Problem 18-19
 
+The password for the next level is stored in a file readme in the homedirectory. Unfortunately, someone has modified .bashrc to log me out each time I log in with SSH. 
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/29b76dd4-edbf-4c50-9d3b-1fac1e0cf0a3)
+
+In order to resolve this, I have to simply remotely run commands through SSH. I used the command `ssh bandit18@bandit.labs.overthewire.org -p 2220 ls` to remotely run the `ls` command. This shows me that there is a file called readme in the home directory. After this I use the command `ssh bandit18@bandit.labs.overthewire.org -p 2220 cat readme` to read the file called readme, which gave me my password.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/89690034-1568-449a-ae1f-e65e0c12ae38)
+
+Password: `awhqfNnAbc1naukrpqDYcF95h7HoMTrC`
+
 ### Problem 19-20
+
+
 
 ***
 
