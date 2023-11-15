@@ -25,19 +25,25 @@ After this I rebooted each of my new VMs, and opened PowerShell on ad02. I began
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/f83c8ef3-4a4f-4ee5-8fdc-651658fb37a8)
 
-### Part 02 - Setting up PSSH
+### Part 02 - Setting up PSSH & SSH Key
 
 After this I exited back out to clone01 and installed the epel-release package with the command `sudo yum install epel-release`, and then the pssh package with `sudo yum install pssh`
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/0f38139a-63dc-4cf1-b5d9-c4e22b8b3ec8)
 
-After this I used the command `ssh-keygen` to generate an SSH key, I left it with the default keynames.
+After this I used the command `ssh-keygen` to generate an SSH key, setting a password and leaving it with the default keynames.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8856b258-7d0c-447c-b525-deaa72fe9fc7)
 
 I then used the command `ls -l .ssh/` to view the file permissions of the content of the hidden ssh folder. After this I used the command `ssh-copy-id isaiah@clone02-isaiah` to copy my created SSH key to clone02.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/d761ba60-ca79-433c-a265-f166c20e7e47)
+
+### Part 03 - SSH-Agent
+
+I then went to set up my SSH key to allow it to not need a password for at least an hour. I did this by using the command `eval `ssh-agent`` and then the command `ssh-add -t 1h` to set the lifetime for the key to an hour. I then tried SSH into clone02-isaiah & clone03-isaiah to see that I did not require a password.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/99eca242-4a89-4638-ba45-bf18c970fd39)
 
 
 
