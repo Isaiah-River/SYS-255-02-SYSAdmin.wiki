@@ -13,5 +13,18 @@ We started this lab with three new Linux VMs in our environment, each had to be 
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/599a5cf8-8cb8-48e3-9a3c-bce50656a4ef)
 
-After this I had to set up an admin account for each account.
+After this I had to set up an admin account for each account, each with the same name and password so that automation can be possible with them further in the lab. I went to each computer and use the command `useradd isaiah` and then set the password with `passwd isaiah`. I then used `usermod -aG wheel isaiah` to set these accounts as administrator accounts.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/5cb3b075-8034-4aa3-8ddf-5cc8fd687fe6)
+
+I then logged into ad02 and added A and PTR records for these newly created computers.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/eb3088c7-e44e-47df-844b-e99167aac565)
+
+After this I rebooted each of my new VMs, and opened PowerShell on ad02. I began by using the command `whoami; hostname` followed by an ssh into isaiah@clone01-isaiah. I then used the command `whoami; hostname; hostname -i; nslookup ad02-isaiah | grep -i name; ping -c1 ad02-isaiah | grep "packets transmitted"`, and then SSHd into clone02, and repeated the process for each of the clone VMs.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/f83c8ef3-4a4f-4ee5-8fdc-651658fb37a8)
+
+
+
 
