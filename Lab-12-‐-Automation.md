@@ -27,7 +27,7 @@ After this I rebooted each of my new VMs, and opened PowerShell on ad02. I began
 
 ### Part 02 - Setting up PSSH
 
-After this I exited back out to clone01 and installed the 
+After this I exited back out to clone01 and installed the epel-release package with the command `sudo yum install epel-release`, and then the pssh package with `sudo yum install pssh`
 
 
 
