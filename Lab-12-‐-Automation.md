@@ -25,6 +25,9 @@ After this I rebooted each of my new VMs, and opened PowerShell on ad02. I began
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/f83c8ef3-4a4f-4ee5-8fdc-651658fb37a8)
 
+### Part 02 - Setting up PSSH
+
+After this I exited back out to clone01 and installed the 
 
 
 
