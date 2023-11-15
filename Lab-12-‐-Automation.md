@@ -29,5 +29,15 @@ After this I rebooted each of my new VMs, and opened PowerShell on ad02. I began
 
 After this I exited back out to clone01 and installed the epel-release package with the command `sudo yum install epel-release`, and then the pssh package with `sudo yum install pssh`
 
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/0f38139a-63dc-4cf1-b5d9-c4e22b8b3ec8)
+
+After this I used the command `ssh-keygen` to generate an SSH key, I left it with the default keynames.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8856b258-7d0c-447c-b525-deaa72fe9fc7)
+
+I then used the command `ls -l .ssh/` to view the file permissions of the content of the hidden ssh folder. After this I used the command `ssh-copy-id isaiah@clone02-isaiah` to copy my created SSH key to clone02.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/d761ba60-ca79-433c-a265-f166c20e7e47)
+
 
 
