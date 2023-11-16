@@ -75,7 +75,11 @@ After this I used the command `ansible all -i psshhosts -a "tail -n 1 /etc/passw
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/b5b4dac5-4dc2-44d6-b971-2241981944c1)
 
-After this I looked into how to add an arbitrary port to the firewall using Ansible. 
+After this I looked into how to add an arbitrary port to the firewall using Ansible. I first used the command `ansible all -b -i psshhosts -a "firewall-cmd --zone=public --add-port=8080/tcp --permanent"` to add the port 8080/tcp to each of the hosts on psshhosts, I then used the command `ansible all -b -i psshhosts -a "firewall-cmd --reload"` to reload the firewall and finally `ansible all -b -i psshhosts -a "firewall-cmd --list-all"` to show the ports open. I then took a screenshot of this for a deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/06421c16-114d-4722-9f06-b5efd89128c4)
+
+
 
 
 
