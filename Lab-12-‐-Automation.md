@@ -79,6 +79,8 @@ After this I looked into how to add an arbitrary port to the firewall using Ansi
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/06421c16-114d-4722-9f06-b5efd89128c4)
 
+### Part 06 - The Ansible Playbook
+
 I started this part by creating a directory with `mkdir Nginx` and then accesing it with `cd Nginx` and then ran the command `wget https://gist.githubusercontent.com/icasimpan/803955c7d43e847ce12ff9422c1cbbc4/raw/c1753594e638590ac4d54e685dd3ae1ee1d9f40a/nginx-centos7.yml` to pull a playbook for Ansible.
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/0fd527a7-f190-4ce4-bb77-c185d3844df0)
@@ -88,6 +90,8 @@ I then edited the downloaded file with `vi nginx-centos7.yml` where I made the f
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/56aa66ab-2a6b-433e-9a68-85fc41b77018)
 
 I then created the file index.html, and ran the command `eval ssh-agent`, and then the command `ssh-add` and then finally ran the command `ansible-playbook nginx-centos7.yml -i ../psshhosts` to run my newly customized playbook.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/b131f9eb-1a7a-49ec-94ad-e34f75ab0266)
 
 
 
