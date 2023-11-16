@@ -87,8 +87,7 @@ I then edited the downloaded file with `vi nginx-centos7.yml` where I made the f
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/56aa66ab-2a6b-433e-9a68-85fc41b77018)
 
-
-
+I then created the file index.html, and ran the command `eval ssh-agent`, and then the command `ssh-add` and then finally ran the command `ansible-playbook nginx-centos7.yml -i ../psshhosts` to run my newly customized playbook.
 
 
 
