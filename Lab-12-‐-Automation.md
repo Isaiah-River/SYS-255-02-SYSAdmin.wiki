@@ -75,6 +75,8 @@ After this I used the command `ansible all -i psshhosts -a "tail -n 1 /etc/passw
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/b5b4dac5-4dc2-44d6-b971-2241981944c1)
 
+After this I looked into how to add an arbitrary port to the firewall using Ansible. 
+
 
 
 
