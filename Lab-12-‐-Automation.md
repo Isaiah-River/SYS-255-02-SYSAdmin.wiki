@@ -83,6 +83,11 @@ I started this part by creating a directory with `mkdir Nginx` and then accesing
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/0fd527a7-f190-4ce4-bb77-c185d3844df0)
 
+I then edited the downloaded file with `vi nginx-centos7.yml` where I made the following modifications:
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/56aa66ab-2a6b-433e-9a68-85fc41b77018)
+
+
 
 
 
