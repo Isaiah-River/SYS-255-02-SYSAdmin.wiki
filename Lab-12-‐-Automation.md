@@ -45,5 +45,18 @@ I then went to set up my SSH key to allow it to not need a password for at least
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/99eca242-4a89-4638-ba45-bf18c970fd39)
 
+### Part 04 - /etc/sudoers
+
+I exited out of my SSH connection, and pulled up clone02-isaiah and clone03-isaiah's VM manually, and after elevating my command prompt, used `vi /etc/sudoers`, and towards the bottom uncommented this line below and saved and quit Vi.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/16c3123c-babc-4bf0-a8db-b3163003ba6a)
+
+After this I SSH'd into clone02-isaiah, where I ran `sudo -i` showing that it no longer needed a password for members who are part of the wheel group.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8518013c-c99c-460f-8171-108d64022fd3)
+
+
+
+
 
 
