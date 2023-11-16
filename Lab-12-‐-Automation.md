@@ -64,7 +64,16 @@ After this I created a hostname file with the command `touch psshhosts` and then
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/f9ba060a-5ce4-4406-b003-04caea4a8609)
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8734ebcc-519b-4672-91f1-0ce8bf40660f)
+ 
+### Part 05 - Ansible
 
+I then installed Ansible with the command `sudo yum install ansible`, after an install I ran the command `ansible all -i psshhosts -m ping` to ping all hosts in the psshhosts file.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/ecdf353f-e81f-41dc-ba96-133676d69e06)
+
+After this I used the command `ansible all -i psshhosts -a "tail -n 1 /etc/passwd"` to read the last line of the /etc/passwd file (one that is readable by everyone) on clone02 & clone03. After this I ran the command `ansible all -i psshhosts -a "tail -n 1 /etc/shadow"` to try and read the /etc/shadow file (which is only readable by root). This resulted in a failure as it was not able to read is as a regular user. In order to resolve this I tagged the flag `-b` making  `ansible all -b -i psshhosts -a "tail -n 1 /etc/shadow"` which tells Ansible that the user associated with the SSH key is a super user.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/b5b4dac5-4dc2-44d6-b971-2241981944c1)
 
 
 
