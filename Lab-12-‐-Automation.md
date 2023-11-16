@@ -55,6 +55,17 @@ After this I SSH'd into clone02-isaiah, where I ran `sudo -i` showing that it no
 
 ![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8518013c-c99c-460f-8171-108d64022fd3)
 
+After this I created a hostname file with the command `touch psshhosts` and then inserted clone02-isaiah and clone03-isaiah on two lines. I then used the commands `pssh -h psshhosts -i uptime`, `pssh -h psshhosts -i uname -a`, `pssh -h psshhosts -i sudo yum -y install tree`, `pssh -h psshhosts -i tree /etc/yum.repos.d/` screenshotting the successful output from each.
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/caec6922-47e9-4129-a65d-cebb360a9527)
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/548f5f29-e741-44d7-8c36-3affacea71be)
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/f9ba060a-5ce4-4406-b003-04caea4a8609)
+
+![image](https://github.com/Isaiah-River/SYS-255-02-SYSAdmin/assets/122812369/8734ebcc-519b-4672-91f1-0ce8bf40660f)
+
+
 
 
 
