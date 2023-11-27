@@ -3,7 +3,11 @@
 This lab serves as a gateway into automation.
 
 **Objectives**
-* 
+* Configure three new VMS - clone01, clone02, & clone03.
+* Familiarize myself with PSSH
+* Configure SSH keys & adjust to not require a password every time
+* Disable a password for sudo
+* Familiarize myself with Ansible
 
 ***
  
